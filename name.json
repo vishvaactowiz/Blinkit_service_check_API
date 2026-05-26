@@ -1,0 +1,3125 @@
+{
+    "pages": {
+        "current": {
+            "name": "search",
+            "pageTitle": "Best Pizza Delivery Restaurants in Surat | Order Online",
+            "pageDescription": "Order Pizza online in Surat, check reviews and ratings, and enjoy quick delivery from top restaurants. Find the perfect Pizza for any occasion. Order now!",
+            "pageUrl": "/surat/delivery/dish-pizza",
+            "title": "Best Pizza Delivery Restaurants in Surat | Order Online",
+            "isNoIndex": false,
+            "ogTitle": "Best Pizza Delivery Restaurants in Surat | Order Online",
+            "ogDescription": "Order Pizza online in Surat, check reviews and ratings, and enjoy quick delivery from top restaurants. Find the perfect Pizza for any occasion. Order now!",
+            "ogPageUrl": "/surat/delivery/dish-pizza",
+            "subType": "delivery",
+            "isMobile": 0,
+            "isTablet": 0,
+            "isOAuthV2Enabled": false,
+            "useAuthSdkForLogin": true,
+            "useAuthSdkForLogout": false,
+            "gaPageType": "Search"
+        },
+        "contact": {
+            "contactPageBannerData": [],
+            "snippetData": [],
+            "formData": {},
+            "buisinessEnquiriesData": {}
+        },
+        "gift": {
+            "crystalData": {}
+        },
+        "goodbye": {},
+        "restaurant": {},
+        "awards": {
+            "cities": [],
+            "cityWinners": [],
+            "currentCity": {},
+            "loader": false
+        },
+        "user": {},
+        "userSettings": {},
+        "sauceBlog": {},
+        "Kitchen": {
+            "kitchenApiKey": "",
+            "defaultLat": 0,
+            "defaultLng": 0
+        },
+        "celebrations": {
+            "setFormRequirement": false
+        },
+        "cdng": {},
+        "postOrder": {
+            "orderData": {},
+            "orderSupportData": {},
+            "deliveryAddressDetails": {},
+            "riderDetails": {
+                "riderName": "",
+                "riderPhone": ""
+            },
+            "restaurantDetails": {},
+            "creatorDetails": {},
+            "deliveryStatus": false,
+            "deliveryMessage": "",
+            "deliveryLabel": "",
+            "status": "",
+            "deliveryTimeStr": "",
+            "pollingStatus": 0,
+            "orderCreationTime": 0,
+            "orderDeliveryTime": 0,
+            "currentStatus": "",
+            "deliveryMode": "",
+            "crystalData": {
+                "items": {}
+            }
+        },
+        "zomaland": {
+            "currentCityId": 0,
+            "pageType": "HOME",
+            "userData": {
+                "tickets": []
+            },
+            "uiStates": {
+                "ticketsModalVisible": false,
+                "showLoader": false,
+                "ticketView": "FULL_TICKET",
+                "galleryIndex": 0,
+                "showTicket": false
+            },
+            "cityLevelData": {},
+            "zomalandPages": {},
+            "zomalandDeepLink": {
+                "link": []
+            }
+        },
+        "orderOnline": {
+            "paymentDetails": {
+                "payment_method_type": "",
+                "isZcreditsSelected": false
+            },
+            "paymentState": {
+                "checkoutStatus": "IDLE",
+                "errorState": {
+                    "code": 0,
+                    "errorMessage": ""
+                }
+            },
+            "kitValidationStatus": false,
+            "makePaymentParams": null,
+            "isPlaceOrderSuccess": false,
+            "sectionVerifyPhone": {
+                "allCountryCode": [],
+                "selectedCountryCode": {}
+            },
+            "sectionAutoApplyPromoCodes": {
+                "autoApplyPromoCodes": []
+            },
+            "trackingData": {},
+            "trackingDataLogin": {
+                "googleAdsPayload": {
+                    "mobileProfileIconClick": {
+                        "eventName": "conversion",
+                        "payload": {
+                            "send_to": "AW-958674130/gEmzCLCZwfABENLpkMkD"
+                        }
+                    },
+                    "loginClick": {
+                        "eventName": "conversion",
+                        "payload": {
+                            "send_to": "AW-958674130/MOW8CIO6-uwBENLpkMkD"
+                        }
+                    },
+                    "signupClick": {
+                        "eventName": "conversion",
+                        "payload": {
+                            "send_to": "AW-958674130/M4gKCJi9-uwBENLpkMkD"
+                        }
+                    },
+                    "signupSuccess": {
+                        "eventName": "conversion",
+                        "payload": {
+                            "send_to": "AW-958674130/NWiMCPrDne0BENLpkMkD"
+                        }
+                    }
+                }
+            }
+        },
+        "deliverycities": {
+            "allO2Cities": []
+        },
+        "zomatoForWork": {},
+        "pageNotFound": {},
+        "collections": {},
+        "collectionDetails": {},
+        "appDownload": {},
+        "contests": {},
+        "search": {
+            "/surat/delivery/dish-pizza": {
+                "sections": {
+                    "SECTION_BASIC_INFO": {
+                        "pageHeading": "Pizza Delivery in Surat",
+                        "isCategoryContextSwitchSupported": true,
+                        "ratingColor": "#E23744"
+                    },
+                    "SECTION_SEARCH_TABS": [
+                        {
+                            "type": "TAB_TYPE_GOOUT",
+                            "url": "/surat/dine-out",
+                            "key": "dineout",
+                            "isSelected": false,
+                            "title": "Dining Out",
+                            "filters": [
+                                {
+                                    "filterType": "category_sheet",
+                                    "filterValue": "go_out_home",
+                                    "postKey": "{\"category_context\":\"go_out_home\"}"
+                                },
+                                {
+                                    "filterType": "context",
+                                    "filterValue": "dineout_home",
+                                    "postKey": "{\"context\":\"dineout_home\"}"
+                                }
+                            ],
+                            "image": "https://b.zmtcdn.com/data/o2_assets/78d25215ff4c1299578ed36eefd5f39d1616149985.png?output-format=webp",
+                            "bgcolor": {
+                                "tint": "100",
+                                "type": "teal"
+                            },
+                            "subTabs": []
+                        },
+                        {
+                            "type": "TAB_TYPE_ORDER",
+                            "url": "/surat/restaurants?category=1",
+                            "key": "delivery",
+                            "isSelected": true,
+                            "title": "Delivery",
+                            "filters": [
+                                {
+                                    "filterType": "category_sheet",
+                                    "filterValue": "delivery_home",
+                                    "postKey": "{\"category_context\":\"delivery_home\"}"
+                                }
+                            ],
+                            "image": "https://b.zmtcdn.com/data/o2_assets/c0bb85d3a6347b2ec070a8db694588261616149578.png?output-format=webp",
+                            "bgcolor": {
+                                "tint": "200",
+                                "type": "yellow"
+                            },
+                            "subTabs": []
+                        }
+                    ],
+                    "SECTION_SPECIAL_INFO": [],
+                    "SECTION_CITY_MAGIC_LINKS": {
+                        "heading": "Explore options near me",
+                        "nearMeData": {
+                            "cuisinesNearMe": [
+                                {
+                                    "name": "Bakery near me",
+                                    "url": "https://www.zomato.com/bakery-restaurants-near-me"
+                                },
+                                {
+                                    "name": "Beverages near me",
+                                    "url": "https://www.zomato.com/beverages-restaurants-near-me"
+                                },
+                                {
+                                    "name": "Biryani near me",
+                                    "url": "https://www.zomato.com/biryani-restaurants-near-me"
+                                },
+                                {
+                                    "name": "Burger near me",
+                                    "url": "https://www.zomato.com/burger-restaurants-near-me"
+                                },
+                                {
+                                    "name": "Cafe near me",
+                                    "url": "https://www.zomato.com/cafe-restaurants-near-me"
+                                },
+                                {
+                                    "name": "Chinese near me",
+                                    "url": "https://www.zomato.com/chinese-restaurants-near-me"
+                                },
+                                {
+                                    "name": "Coffee near me",
+                                    "url": "https://www.zomato.com/coffee-restaurants-near-me"
+                                },
+                                {
+                                    "name": "Desserts near me",
+                                    "url": "https://www.zomato.com/desserts-restaurants-near-me"
+                                },
+                                {
+                                    "name": "Gujarati near me",
+                                    "url": "https://www.zomato.com/gujarati-restaurants-near-me"
+                                },
+                                {
+                                    "name": "Ice Cream near me",
+                                    "url": "https://www.zomato.com/ice-cream-restaurants-near-me"
+                                },
+                                {
+                                    "name": "Italian near me",
+                                    "url": "https://www.zomato.com/italian-restaurants-near-me"
+                                },
+                                {
+                                    "name": "North Indian near me",
+                                    "url": "https://www.zomato.com/north-indian-restaurants-near-me"
+                                },
+                                {
+                                    "name": "Pasta near me",
+                                    "url": "https://www.zomato.com/"
+                                },
+                                {
+                                    "name": "Pizza near me",
+                                    "url": "https://www.zomato.com/pizza-restaurants-near-me"
+                                },
+                                {
+                                    "name": "Sandwich near me",
+                                    "url": "https://www.zomato.com/sandwich-restaurants-near-me"
+                                },
+                                {
+                                    "name": "Shake near me",
+                                    "url": "https://www.zomato.com/"
+                                },
+                                {
+                                    "name": "Sichuan near me",
+                                    "url": "https://www.zomato.com/sichuan-restaurants-near-me"
+                                },
+                                {
+                                    "name": "South Indian near me",
+                                    "url": "https://www.zomato.com/south-indian-restaurants-near-me"
+                                },
+                                {
+                                    "name": "Street near me",
+                                    "url": "https://www.zomato.com/street-food-restaurants-near-me"
+                                },
+                                {
+                                    "name": "Tea near me",
+                                    "url": "https://www.zomato.com/tea-restaurants-near-me"
+                                }
+                            ],
+                            "cuisinesNearMeTitle": "Popular cuisines near me",
+                            "restaurantsNearMe": [
+                                {
+                                    "name": "Bakeries near me",
+                                    "url": "https://www.zomato.com/bakeries-near-me"
+                                },
+                                {
+                                    "name": "Bars near me",
+                                    "url": "https://www.zomato.com/bars-near-me"
+                                },
+                                {
+                                    "name": "Beverage Shops near me",
+                                    "url": "https://www.zomato.com/beverage-shops-near-me"
+                                },
+                                {
+                                    "name": "Bhojanalya near me",
+                                    "url": "https://www.zomato.com/bhojanalya-near-me"
+                                },
+                                {
+                                    "name": "Caf\u00c3\u00a9s near me",
+                                    "url": "https://www.zomato.com/cafes-near-me"
+                                },
+                                {
+                                    "name": "Casual Dining near me",
+                                    "url": "https://www.zomato.com/casual-dining-near-me"
+                                },
+                                {
+                                    "name": "Dessert Parlors near me",
+                                    "url": "https://www.zomato.com/dessert-parlor-near-me"
+                                },
+                                {
+                                    "name": "Dhabas near me",
+                                    "url": "https://www.zomato.com/dhabas-near-me"
+                                },
+                                {
+                                    "name": "Fine Dining near me",
+                                    "url": "https://www.zomato.com/fine-dining-near-me"
+                                },
+                                {
+                                    "name": "Food Courts near me",
+                                    "url": "https://www.zomato.com/food-courts-near-me"
+                                },
+                                {
+                                    "name": "Food Trucks near me",
+                                    "url": "https://www.zomato.com/food-trucks-near-me"
+                                },
+                                {
+                                    "name": "Kiosks near me",
+                                    "url": "https://www.zomato.com/kiosks-near-me"
+                                },
+                                {
+                                    "name": "Paan Shop near me",
+                                    "url": "https://www.zomato.com/paan-shop-near-me"
+                                },
+                                {
+                                    "name": "Quick Bites near me",
+                                    "url": "https://www.zomato.com/quick-bites-near-me"
+                                },
+                                {
+                                    "name": "Sweet Shops near me",
+                                    "url": "https://www.zomato.com/sweet-shops-near-me"
+                                }
+                            ],
+                            "restaurantsNearMeTitle": "Popular restaurant types near me"
+                        },
+                        "topChainsData": {
+                            "topChainsHeading": "Top restaurant chains",
+                            "topChains": [
+                                {
+                                    "name": "Burger King",
+                                    "url": "https://www.zomato.com/surat/restaurants/burger-king"
+                                },
+                                {
+                                    "name": "KFC",
+                                    "url": "https://www.zomato.com/surat/restaurants/kfc"
+                                },
+                                {
+                                    "name": "McDonald's",
+                                    "url": "https://www.zomato.com/surat/restaurants/mcdonalds"
+                                },
+                                {
+                                    "name": "Pizza Hut",
+                                    "url": "https://www.zomato.com/surat/restaurants/pizza-hut"
+                                },
+                                {
+                                    "name": "Subway",
+                                    "url": "https://www.zomato.com/surat/restaurants/subway-1"
+                                },
+                                {
+                                    "name": "WOW! Momo",
+                                    "url": "https://www.zomato.com/surat/restaurants/wow-momo"
+                                }
+                            ]
+                        },
+                        "o2CitiesData": {
+                            "o2CitiesHeading": "Cities we deliver to",
+                            "o2Cities": [
+                                {
+                                    "name": "Delhi NCR",
+                                    "url": "https://www.zomato.com/ncr/delivery"
+                                },
+                                {
+                                    "name": "Kolkata",
+                                    "url": "https://www.zomato.com/kolkata/delivery"
+                                },
+                                {
+                                    "name": "Mumbai",
+                                    "url": "https://www.zomato.com/mumbai/delivery"
+                                },
+                                {
+                                    "name": "Bengaluru",
+                                    "url": "https://www.zomato.com/bangalore/delivery"
+                                },
+                                {
+                                    "name": "Pune",
+                                    "url": "https://www.zomato.com/pune/delivery"
+                                },
+                                {
+                                    "name": "Hyderabad",
+                                    "url": "https://www.zomato.com/hyderabad/delivery"
+                                },
+                                {
+                                    "name": "Chennai",
+                                    "url": "https://www.zomato.com/chennai/delivery"
+                                },
+                                {
+                                    "name": "Lucknow",
+                                    "url": "https://www.zomato.com/lucknow/delivery"
+                                },
+                                {
+                                    "name": "Kochi",
+                                    "url": "https://www.zomato.com/kochi/delivery"
+                                },
+                                {
+                                    "name": "Jaipur",
+                                    "url": "https://www.zomato.com/jaipur/delivery"
+                                },
+                                {
+                                    "name": "Ahmedabad",
+                                    "url": "https://www.zomato.com/ahmedabad/delivery"
+                                },
+                                {
+                                    "name": "Chandigarh",
+                                    "url": "https://www.zomato.com/chandigarh/delivery"
+                                },
+                                {
+                                    "name": "Goa",
+                                    "url": "https://www.zomato.com/goa/delivery"
+                                },
+                                {
+                                    "name": "Indore",
+                                    "url": "https://www.zomato.com/indore/delivery"
+                                },
+                                {
+                                    "name": "Gangtok",
+                                    "url": "https://www.zomato.com/gangtok/delivery"
+                                },
+                                {
+                                    "name": "Nashik",
+                                    "url": "https://www.zomato.com/nashik/delivery"
+                                },
+                                {
+                                    "name": "Ooty",
+                                    "url": "https://www.zomato.com/ooty/delivery"
+                                },
+                                {
+                                    "name": "Shimla",
+                                    "url": "https://www.zomato.com/shimla/delivery"
+                                },
+                                {
+                                    "name": "Ludhiana",
+                                    "url": "https://www.zomato.com/ludhiana/delivery"
+                                },
+                                {
+                                    "name": "Guwahati",
+                                    "url": "https://www.zomato.com/guwahati/delivery"
+                                },
+                                {
+                                    "name": "Amritsar",
+                                    "url": "https://www.zomato.com/amritsar/delivery"
+                                },
+                                {
+                                    "name": "Kanpur",
+                                    "url": "https://www.zomato.com/kanpur/delivery"
+                                },
+                                {
+                                    "name": "Allahabad",
+                                    "url": "https://www.zomato.com/allahabad/delivery"
+                                },
+                                {
+                                    "name": "Aurangabad",
+                                    "url": "https://www.zomato.com/aurangabad/delivery"
+                                },
+                                {
+                                    "name": "Bhopal",
+                                    "url": "https://www.zomato.com/bhopal/delivery"
+                                },
+                                {
+                                    "name": "Ranchi",
+                                    "url": "https://www.zomato.com/ranchi/delivery"
+                                },
+                                {
+                                    "name": "Visakhapatnam",
+                                    "url": "https://www.zomato.com/visakhapatnam/delivery"
+                                },
+                                {
+                                    "name": "Bhubaneswar",
+                                    "url": "https://www.zomato.com/bhubaneswar/delivery"
+                                },
+                                {
+                                    "name": "Coimbatore",
+                                    "url": "https://www.zomato.com/coimbatore/delivery"
+                                },
+                                {
+                                    "name": "Mangalore",
+                                    "url": "https://www.zomato.com/mangalore/delivery"
+                                },
+                                {
+                                    "name": "Vadodara",
+                                    "url": "https://www.zomato.com/vadodara/delivery"
+                                },
+                                {
+                                    "name": "Nagpur",
+                                    "url": "https://www.zomato.com/nagpur/delivery"
+                                },
+                                {
+                                    "name": "Agra",
+                                    "url": "https://www.zomato.com/agra/delivery"
+                                },
+                                {
+                                    "name": "Dehradun",
+                                    "url": "https://www.zomato.com/dehradun/delivery"
+                                },
+                                {
+                                    "name": "Mysore",
+                                    "url": "https://www.zomato.com/mysore/delivery"
+                                },
+                                {
+                                    "name": "Puducherry",
+                                    "url": "https://www.zomato.com/puducherry/delivery"
+                                },
+                                {
+                                    "name": "Surat",
+                                    "url": "https://www.zomato.com/surat/delivery"
+                                },
+                                {
+                                    "name": "Varanasi",
+                                    "url": "https://www.zomato.com/varanasi/delivery"
+                                },
+                                {
+                                    "name": "Patna",
+                                    "url": "https://www.zomato.com/patna/delivery"
+                                },
+                                {
+                                    "name": "Udaipur",
+                                    "url": "https://www.zomato.com/udaipur/delivery"
+                                },
+                                {
+                                    "name": "Srinagar",
+                                    "url": "https://www.zomato.com/srinagar/delivery"
+                                },
+                                {
+                                    "name": "Khajuraho",
+                                    "url": "https://www.zomato.com/khajuraho/delivery"
+                                },
+                                {
+                                    "name": "Neemrana",
+                                    "url": "https://www.zomato.com/neemrana/delivery"
+                                },
+                                {
+                                    "name": "Cuttack",
+                                    "url": "https://www.zomato.com/cuttack/delivery"
+                                },
+                                {
+                                    "name": "Trivandrum",
+                                    "url": "https://www.zomato.com/trivandrum/delivery"
+                                },
+                                {
+                                    "name": "Haridwar",
+                                    "url": "https://www.zomato.com/haridwar/delivery"
+                                },
+                                {
+                                    "name": "Leh",
+                                    "url": "https://www.zomato.com/leh/delivery"
+                                },
+                                {
+                                    "name": "Pushkar",
+                                    "url": "https://www.zomato.com/pushkar/delivery"
+                                },
+                                {
+                                    "name": "Rajkot",
+                                    "url": "https://www.zomato.com/rajkot/delivery"
+                                },
+                                {
+                                    "name": "Madurai",
+                                    "url": "https://www.zomato.com/madurai/delivery"
+                                },
+                                {
+                                    "name": "Kozhikode",
+                                    "url": "https://www.zomato.com/kozhikode/delivery"
+                                },
+                                {
+                                    "name": "Alappuzha",
+                                    "url": "https://www.zomato.com/alappuzha/delivery"
+                                },
+                                {
+                                    "name": "Thrissur",
+                                    "url": "https://www.zomato.com/thrissur/delivery"
+                                },
+                                {
+                                    "name": "Manipal",
+                                    "url": "https://www.zomato.com/manipal/delivery"
+                                },
+                                {
+                                    "name": "Vijayawada",
+                                    "url": "https://www.zomato.com/vijayawada/delivery"
+                                },
+                                {
+                                    "name": "Jodhpur",
+                                    "url": "https://www.zomato.com/jodhpur/delivery"
+                                },
+                                {
+                                    "name": "Kota",
+                                    "url": "https://www.zomato.com/kota/delivery"
+                                },
+                                {
+                                    "name": "Ajmer",
+                                    "url": "https://www.zomato.com/ajmer/delivery"
+                                },
+                                {
+                                    "name": "Mussoorie",
+                                    "url": "https://www.zomato.com/mussoorie/delivery"
+                                },
+                                {
+                                    "name": "Rishikesh",
+                                    "url": "https://www.zomato.com/rishikesh/delivery"
+                                },
+                                {
+                                    "name": "Jalandhar",
+                                    "url": "https://www.zomato.com/jalandhar/delivery"
+                                },
+                                {
+                                    "name": "Jammu",
+                                    "url": "https://www.zomato.com/jammu/delivery"
+                                },
+                                {
+                                    "name": "Manali",
+                                    "url": "https://www.zomato.com/manali/delivery"
+                                }
+                            ],
+                            "seeMoreText": "All delivery cities",
+                            "seeMoreUrl": "https://www.zomato.com/delivery-cities"
+                        },
+                        "dishCityData": {
+                            "title": "Popular Dishes Near Me",
+                            "dishes": [
+                                {
+                                    "name": "Chicken Biryani",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-chicken-biryani"
+                                },
+                                {
+                                    "name": "Biryani",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-biryani"
+                                },
+                                {
+                                    "name": "Coffee",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-coffee"
+                                },
+                                {
+                                    "name": "South Indian Meal",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-south-indian-meal"
+                                },
+                                {
+                                    "name": "Salad",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-salad"
+                                },
+                                {
+                                    "name": "Hot Chocolate",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-hot-chocolate"
+                                },
+                                {
+                                    "name": "Veg Biryani",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-veg-biryani"
+                                },
+                                {
+                                    "name": "Thali",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-thali"
+                                },
+                                {
+                                    "name": "Idli",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-idli"
+                                },
+                                {
+                                    "name": "Fried Rice",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-fried-rice"
+                                },
+                                {
+                                    "name": "Jalebi",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-jalebi"
+                                },
+                                {
+                                    "name": "Cake",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-cake"
+                                },
+                                {
+                                    "name": "Lunch Buffet",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-lunch-buffet"
+                                },
+                                {
+                                    "name": "Cold Coffee",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-cold-coffee"
+                                },
+                                {
+                                    "name": "Pastry",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-pastry"
+                                },
+                                {
+                                    "name": "Waffles",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-waffles"
+                                },
+                                {
+                                    "name": "Andhra Meal",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-andhra-meal"
+                                },
+                                {
+                                    "name": "Veg Thali",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-veg-thali"
+                                },
+                                {
+                                    "name": "Ramen",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-ramen"
+                                },
+                                {
+                                    "name": "Chocolate Cake",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-chocolate-cake"
+                                },
+                                {
+                                    "name": "Ice Cream",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-ice-cream"
+                                },
+                                {
+                                    "name": "Fish Thali",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-fish-thali"
+                                },
+                                {
+                                    "name": "Gulab Jamun",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-gulab-jamun"
+                                },
+                                {
+                                    "name": "Chole Bhature",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-chole-bhature"
+                                },
+                                {
+                                    "name": "Buffet Breakfast",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-buffet-breakfast"
+                                },
+                                {
+                                    "name": "Kadhai Paneer",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-kadhai-paneer"
+                                },
+                                {
+                                    "name": "Pav Bhaji",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-pav-bhaji"
+                                },
+                                {
+                                    "name": "Chicken Shawarma",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-chicken-shawarma"
+                                },
+                                {
+                                    "name": "Sandwich",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-sandwich"
+                                },
+                                {
+                                    "name": "Chicken Fried Rice",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-chicken-fried-rice"
+                                },
+                                {
+                                    "name": "Fish",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-fish"
+                                },
+                                {
+                                    "name": "Juice",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-juice"
+                                },
+                                {
+                                    "name": "Mutton Biryani",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-mutton-biryani"
+                                },
+                                {
+                                    "name": "Rajasthani Thali",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-rajasthani-thali"
+                                },
+                                {
+                                    "name": "Meals",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-meals"
+                                },
+                                {
+                                    "name": "Pizza",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-pizza"
+                                },
+                                {
+                                    "name": "Vada Pav",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-vada-pav"
+                                },
+                                {
+                                    "name": "North Indian Meal",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-north-indian-meal"
+                                },
+                                {
+                                    "name": "Masala Dosa",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-masala-dosa"
+                                },
+                                {
+                                    "name": "Buffet Dinner",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-buffet-dinner"
+                                },
+                                {
+                                    "name": "Samosa",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-samosa"
+                                },
+                                {
+                                    "name": "Dal Bati",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-dal-bati"
+                                },
+                                {
+                                    "name": "Dal Khichdi",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-dal-khichdi"
+                                },
+                                {
+                                    "name": "Dinner",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-dinner"
+                                },
+                                {
+                                    "name": "Chowmein",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-chowmein"
+                                },
+                                {
+                                    "name": "Pancake",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-pancake"
+                                },
+                                {
+                                    "name": "Maggi",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-maggi"
+                                },
+                                {
+                                    "name": "Mutton",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-mutton"
+                                },
+                                {
+                                    "name": "Sweets",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-sweets"
+                                },
+                                {
+                                    "name": "Mandi",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-mandi"
+                                },
+                                {
+                                    "name": "Momos",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-momos"
+                                },
+                                {
+                                    "name": "Punjabi",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-punjabi"
+                                },
+                                {
+                                    "name": "Burger",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-burger"
+                                },
+                                {
+                                    "name": "Chilli Chicken",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-chilli-chicken"
+                                },
+                                {
+                                    "name": "Desserts",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-desserts"
+                                },
+                                {
+                                    "name": "Dosa",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-dosa"
+                                },
+                                {
+                                    "name": "Soup",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-soup"
+                                },
+                                {
+                                    "name": "Paneer",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-paneer"
+                                },
+                                {
+                                    "name": "Sizzler",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-sizzler"
+                                },
+                                {
+                                    "name": "Paratha",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-paratha"
+                                },
+                                {
+                                    "name": "Tea",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-tea"
+                                },
+                                {
+                                    "name": "Egg",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-egg"
+                                },
+                                {
+                                    "name": "Sushi",
+                                    "url": "https://www.zomato.com/surat/delivery/dish-sushi"
+                                }
+                            ]
+                        }
+                    },
+                    "SECTION_SEARCH_RESULT": [
+                        {
+                            "type": "restaurant",
+                            "info": {
+                                "resId": 20236560,
+                                "name": "La Pino'z Pizza",
+                                "image": {
+                                    "url": "https://b.zmtcdn.com/data/dish_photos/cab/19c50a2e316229dd7d95d40594c7ecab.jpg?output-format=webp"
+                                },
+                                "o2FeaturedImage": {
+                                    "url": "https://b.zmtcdn.com/data/pictures/0/20236560/04112c8943533daa6d2465256856c7da_o2_featured_v2.jpg?output-format=webp"
+                                },
+                                "rating": {
+                                    "has_fake_reviews": 0,
+                                    "aggregate_rating": "3.8",
+                                    "rating_text": "3.8",
+                                    "rating_subtitle": "Good",
+                                    "rating_color": "9ACD32",
+                                    "votes": "3,647",
+                                    "subtext": "REVIEWS",
+                                    "is_new": false
+                                },
+                                "ratingNew": {
+                                    "newlyOpenedObj": null,
+                                    "suspiciousReviewObj": null,
+                                    "ratings": {
+                                        "DINING": {
+                                            "rating_type": "DINING",
+                                            "rating": "3.6",
+                                            "reviewCount": "15",
+                                            "reviewTextSmall": "15 Reviews",
+                                            "subtext": "15 Dining Reviews",
+                                            "color": "#1C1C1C",
+                                            "ratingV2": "3.6",
+                                            "subtitle": "DINING",
+                                            "sideSubTitle": "Dining Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "500"
+                                            },
+                                            "newOnDining": false
+                                        },
+                                        "DELIVERY": {
+                                            "rating_type": "DELIVERY",
+                                            "rating": "4.0",
+                                            "reviewCount": "3,632",
+                                            "reviewTextSmall": "3,632 Reviews",
+                                            "subtext": "3,632 Delivery Reviews",
+                                            "color": "#E23744",
+                                            "ratingV2": "4.0",
+                                            "subtitle": "DELIVERY",
+                                            "sideSubTitle": "Delivery Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "700"
+                                            },
+                                            "newOnDelivery": false
+                                        }
+                                    }
+                                },
+                                "cft": {
+                                    "text": "\u00e2\u0082\u00b9500 for two"
+                                },
+                                "cfo": {
+                                    "text": "\u00e2\u0082\u00b9200 for one"
+                                },
+                                "locality": {
+                                    "name": "Udhna Gam, Surat",
+                                    "address": "276/277/2, Plot 52, Udhna Gam, Surat",
+                                    "localityUrl": "surat/udhna-gam-restaurants"
+                                },
+                                "timing": {
+                                    "text": "",
+                                    "color": ""
+                                },
+                                "cuisine": [
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiODJcIl19Il0%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/pizza/",
+                                        "name": "Pizza"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNTVcIl19Il0%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/italian/",
+                                        "name": "Italian"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTA2NFwiXX0iXQ%3D%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/pasta/",
+                                        "name": "Pasta"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNDBcIl19Il0%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/fast-food/",
+                                        "name": "Fast Food"
+                                    }
+                                ],
+                                "should_ban_ugc": false,
+                                "costText": {
+                                    "text": "\u00e2\u0082\u00b9200 for one"
+                                }
+                            },
+                            "order": {
+                                "deliveryTime": "20 min",
+                                "isServiceable": true,
+                                "hasOnlineOrdering": true,
+                                "actionInfo": {
+                                    "text": "Order Now",
+                                    "clickUrl": "/surat/la-pinoz-pizza-udhna-gam/order"
+                                }
+                            },
+                            "gold": [],
+                            "takeaway": [],
+                            "cardAction": {
+                                "text": "",
+                                "clickUrl": "/surat/la-pinoz-pizza-udhna-gam/order?contextual_menu_params=eyJkaXNoX3NlYXJjaCI6eyJ0aXRsZSI6IkJlc3QgaW4gUGl6emEiLCJkaXNoX2lkcyI6WyI2ODk4NyJdLCJjdWlzaW5lX2lkcyI6W119fQ%3D%3D",
+                                "clickActionDeeplink": ""
+                            },
+                            "distance": "948 m",
+                            "isPromoted": false,
+                            "promotedText": "",
+                            "trackingData": [],
+                            "allCTA": [],
+                            "promoOffer": "",
+                            "checkBulkOffers": true,
+                            "bulkOffers": [
+                                {
+                                    "text": "30% OFF",
+                                    "color": {
+                                        "tint": "500",
+                                        "type": "blue"
+                                    }
+                                }
+                            ],
+                            "isDisabled": false,
+                            "bottomContainers": []
+                        },
+                        {
+                            "type": "restaurant",
+                            "info": {
+                                "resId": 19067472,
+                                "name": "Ajay's",
+                                "image": {
+                                    "url": "https://b.zmtcdn.com/data/pictures/chains/5/3800495/5984ad83a03e2b36af0c634f9840b130_o2_featured_v2.jpg?output-format=webp"
+                                },
+                                "o2FeaturedImage": {
+                                    "url": "https://b.zmtcdn.com/data/pictures/chains/5/3800495/5984ad83a03e2b36af0c634f9840b130_o2_featured_v2.jpg?output-format=webp"
+                                },
+                                "rating": {
+                                    "has_fake_reviews": 0,
+                                    "aggregate_rating": "3.7",
+                                    "rating_text": "3.7",
+                                    "rating_subtitle": "Good",
+                                    "rating_color": "9ACD32",
+                                    "votes": "2,629",
+                                    "subtext": "REVIEWS",
+                                    "is_new": false
+                                },
+                                "ratingNew": {
+                                    "newlyOpenedObj": null,
+                                    "suspiciousReviewObj": null,
+                                    "ratings": {
+                                        "DINING": {
+                                            "rating_type": "DINING",
+                                            "rating": "3.6",
+                                            "reviewCount": "35",
+                                            "reviewTextSmall": "35 Reviews",
+                                            "subtext": "35 Dining Reviews",
+                                            "color": "#1C1C1C",
+                                            "ratingV2": "3.6",
+                                            "subtitle": "DINING",
+                                            "sideSubTitle": "Dining Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "500"
+                                            },
+                                            "newOnDining": false
+                                        },
+                                        "DELIVERY": {
+                                            "rating_type": "DELIVERY",
+                                            "rating": "3.8",
+                                            "reviewCount": "2,594",
+                                            "reviewTextSmall": "2,594 Reviews",
+                                            "subtext": "2,594 Delivery Reviews",
+                                            "color": "#E23744",
+                                            "ratingV2": "3.8",
+                                            "subtitle": "DELIVERY",
+                                            "sideSubTitle": "Delivery Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "600"
+                                            },
+                                            "newOnDelivery": false
+                                        }
+                                    }
+                                },
+                                "cft": {
+                                    "text": "\u00e2\u0082\u00b9100 for two"
+                                },
+                                "cfo": {
+                                    "text": "\u00e2\u0082\u00b940 for one"
+                                },
+                                "locality": {
+                                    "name": "Udhna Gam, Surat",
+                                    "address": "Udhna Khadi, Udhna Bus Depo, Near Jayesh Medical, Udhna Gam, Surat",
+                                    "localityUrl": "surat/udhna-gam-restaurants"
+                                },
+                                "timing": {
+                                    "text": "",
+                                    "color": ""
+                                },
+                                "cuisine": [
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTY4XCJdfSJd",
+                                        "url": "https://www.zomato.com/surat/restaurants/burger/",
+                                        "name": "Burger"
+                                    }
+                                ],
+                                "should_ban_ugc": false,
+                                "costText": {
+                                    "text": "\u00e2\u0082\u00b940 for one"
+                                }
+                            },
+                            "order": {
+                                "deliveryTime": "20 min",
+                                "isServiceable": true,
+                                "hasOnlineOrdering": true,
+                                "actionInfo": {
+                                    "text": "Order Now",
+                                    "clickUrl": "/surat/ajays-udhna-gam/order"
+                                }
+                            },
+                            "gold": [],
+                            "takeaway": [],
+                            "cardAction": {
+                                "text": "",
+                                "clickUrl": "/surat/ajays-udhna-gam/order?contextual_menu_params=eyJkaXNoX3NlYXJjaCI6eyJ0aXRsZSI6IkJlc3QgaW4gUGl6emEiLCJkaXNoX2lkcyI6WyI2ODk4NyJdLCJjdWlzaW5lX2lkcyI6W119fQ%3D%3D",
+                                "clickActionDeeplink": ""
+                            },
+                            "distance": "1.1 km",
+                            "isPromoted": false,
+                            "promotedText": "",
+                            "trackingData": [],
+                            "allCTA": [],
+                            "promoOffer": "",
+                            "checkBulkOffers": true,
+                            "bulkOffers": [
+                                {
+                                    "text": "30% OFF",
+                                    "color": {
+                                        "tint": "500",
+                                        "type": "blue"
+                                    }
+                                }
+                            ],
+                            "isDisabled": false,
+                            "bottomContainers": []
+                        },
+                        {
+                            "type": "restaurant",
+                            "info": {
+                                "resId": 22338304,
+                                "name": "Ajay's",
+                                "image": {
+                                    "url": "https://b.zmtcdn.com/data/pictures/4/22338304/fa5d91f4db6b01e41f2386e9c59dd3f9_o2_featured_v2.jpg?output-format=webp"
+                                },
+                                "o2FeaturedImage": {
+                                    "url": "https://b.zmtcdn.com/data/pictures/4/22338304/fa5d91f4db6b01e41f2386e9c59dd3f9_o2_featured_v2.jpg?output-format=webp"
+                                },
+                                "rating": {
+                                    "has_fake_reviews": 0,
+                                    "aggregate_rating": "4.0",
+                                    "rating_text": "4.0",
+                                    "rating_subtitle": "Very Good",
+                                    "rating_color": "5BA829",
+                                    "votes": "79",
+                                    "subtext": "REVIEWS",
+                                    "is_new": false
+                                },
+                                "ratingNew": {
+                                    "newlyOpenedObj": null,
+                                    "suspiciousReviewObj": null,
+                                    "ratings": {
+                                        "DINING": {
+                                            "rating_type": "DINING",
+                                            "rating": "",
+                                            "reviewCount": "0",
+                                            "reviewTextSmall": "0 Reviews",
+                                            "subtext": "Does not offer Dining",
+                                            "color": "",
+                                            "ratingV2": "-",
+                                            "subtitle": "DINING",
+                                            "sideSubTitle": "Dining Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "100"
+                                            },
+                                            "textColorV2": {
+                                                "type": "green",
+                                                "tint": "500"
+                                            },
+                                            "newOnDining": false
+                                        },
+                                        "DELIVERY": {
+                                            "rating_type": "DELIVERY",
+                                            "rating": "4.0",
+                                            "reviewCount": "79",
+                                            "reviewTextSmall": "79 Reviews",
+                                            "subtext": "79 Delivery Reviews",
+                                            "color": "#E23744",
+                                            "ratingV2": "4.0",
+                                            "subtitle": "DELIVERY",
+                                            "sideSubTitle": "Delivery Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "700"
+                                            },
+                                            "newOnDelivery": false
+                                        }
+                                    }
+                                },
+                                "cft": {
+                                    "text": "\u00e2\u0082\u00b9200 for two"
+                                },
+                                "cfo": {
+                                    "text": "\u00e2\u0082\u00b9100 for one"
+                                },
+                                "locality": {
+                                    "name": "Althan Bhatar, Surat",
+                                    "address": "3, Gound Floor, Sant Tukaram Society 2, Bhatar Road, Althan Bhatar, Surat",
+                                    "localityUrl": "surat/althan-bhatar-restaurants"
+                                },
+                                "timing": {
+                                    "text": "",
+                                    "color": ""
+                                },
+                                "cuisine": [
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNDBcIl19Il0%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/fast-food/",
+                                        "name": "Fast Food"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiODJcIl19Il0%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/pizza/",
+                                        "name": "Pizza"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTY4XCJdfSJd",
+                                        "url": "https://www.zomato.com/surat/restaurants/burger/",
+                                        "name": "Burger"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMjcwXCJdfSJd",
+                                        "url": "https://www.zomato.com/surat/restaurants/beverages/",
+                                        "name": "Beverages"
+                                    }
+                                ],
+                                "should_ban_ugc": false,
+                                "costText": {
+                                    "text": "\u00e2\u0082\u00b9100 for one"
+                                }
+                            },
+                            "order": {
+                                "deliveryTime": "20 min",
+                                "isServiceable": true,
+                                "hasOnlineOrdering": true,
+                                "actionInfo": {
+                                    "text": "Order Now",
+                                    "clickUrl": "/surat/ajays-althan-bhatar/order"
+                                }
+                            },
+                            "gold": [],
+                            "takeaway": [],
+                            "cardAction": {
+                                "text": "",
+                                "clickUrl": "/surat/ajays-althan-bhatar/order?contextual_menu_params=eyJkaXNoX3NlYXJjaCI6eyJ0aXRsZSI6IkJlc3QgaW4gUGl6emEiLCJkaXNoX2lkcyI6WyI2ODk4NyJdLCJjdWlzaW5lX2lkcyI6W119fQ%3D%3D",
+                                "clickActionDeeplink": ""
+                            },
+                            "distance": "1.9 km",
+                            "isPromoted": false,
+                            "promotedText": "",
+                            "trackingData": [],
+                            "allCTA": [],
+                            "promoOffer": "",
+                            "checkBulkOffers": true,
+                            "bulkOffers": [
+                                {
+                                    "text": "30% OFF",
+                                    "color": {
+                                        "tint": "500",
+                                        "type": "blue"
+                                    }
+                                }
+                            ],
+                            "isDisabled": false,
+                            "bottomContainers": []
+                        },
+                        {
+                            "type": "restaurant",
+                            "info": {
+                                "resId": 20041278,
+                                "name": "Laziz Pizza",
+                                "image": {
+                                    "url": "https://b.zmtcdn.com/data/dish_photos/447/81b88fdbf58adef1ceff5673ba343447.jpg?output-format=webp"
+                                },
+                                "o2FeaturedImage": {
+                                    "url": "https://b.zmtcdn.com/data/pictures/8/20041278/30d8bc8fe8fb81c5122e548dc7a2b75c_o2_featured_v2.jpg?output-format=webp"
+                                },
+                                "rating": {
+                                    "has_fake_reviews": 0,
+                                    "aggregate_rating": "3.5",
+                                    "rating_text": "3.5",
+                                    "rating_subtitle": "Good",
+                                    "rating_color": "9ACD32",
+                                    "votes": "2,116",
+                                    "subtext": "REVIEWS",
+                                    "is_new": false
+                                },
+                                "ratingNew": {
+                                    "newlyOpenedObj": null,
+                                    "suspiciousReviewObj": null,
+                                    "ratings": {
+                                        "DINING": {
+                                            "rating_type": "DINING",
+                                            "rating": "",
+                                            "reviewCount": "0",
+                                            "reviewTextSmall": "0 Reviews",
+                                            "subtext": "Does not offer Dining",
+                                            "color": "",
+                                            "ratingV2": "-",
+                                            "subtitle": "DINING",
+                                            "sideSubTitle": "Dining Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "100"
+                                            },
+                                            "textColorV2": {
+                                                "type": "green",
+                                                "tint": "500"
+                                            },
+                                            "newOnDining": false
+                                        },
+                                        "DELIVERY": {
+                                            "rating_type": "DELIVERY",
+                                            "rating": "3.5",
+                                            "reviewCount": "2,116",
+                                            "reviewTextSmall": "2,116 Reviews",
+                                            "subtext": "2,116 Delivery Reviews",
+                                            "color": "#E23744",
+                                            "ratingV2": "3.5",
+                                            "subtitle": "DELIVERY",
+                                            "sideSubTitle": "Delivery Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "500"
+                                            },
+                                            "newOnDelivery": false
+                                        }
+                                    }
+                                },
+                                "cft": {
+                                    "text": "\u00e2\u0082\u00b9500 for two"
+                                },
+                                "cfo": {
+                                    "text": "\u00e2\u0082\u00b9200 for one"
+                                },
+                                "locality": {
+                                    "name": "Sagrampura, Surat",
+                                    "address": "Shop 8, Navsarjan Apartment, Kailash Nagar Road, Mahadev Nagar Society, Sagrampura, Surat",
+                                    "localityUrl": "surat/sagrampura-restaurants"
+                                },
+                                "timing": {
+                                    "text": "",
+                                    "color": ""
+                                },
+                                "cuisine": [
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNDBcIl19Il0%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/fast-food/",
+                                        "name": "Fast Food"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTY4XCJdfSJd",
+                                        "url": "https://www.zomato.com/surat/restaurants/burger/",
+                                        "name": "Burger"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMzA0XCJdfSJd",
+                                        "url": "https://www.zomato.com/surat/restaurants/sandwich/",
+                                        "name": "Sandwich"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiODJcIl19Il0%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/pizza/",
+                                        "name": "Pizza"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMjcwXCJdfSJd",
+                                        "url": "https://www.zomato.com/surat/restaurants/beverages/",
+                                        "name": "Beverages"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTAwXCJdfSJd",
+                                        "url": "https://www.zomato.com/surat/restaurants/desserts/",
+                                        "name": "Desserts"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTA2NFwiXX0iXQ%3D%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/pasta/",
+                                        "name": "Pasta"
+                                    }
+                                ],
+                                "should_ban_ugc": false,
+                                "costText": {
+                                    "text": "\u00e2\u0082\u00b9200 for one"
+                                }
+                            },
+                            "order": {
+                                "deliveryTime": "25 min",
+                                "isServiceable": true,
+                                "hasOnlineOrdering": true,
+                                "actionInfo": {
+                                    "text": "Order Now",
+                                    "clickUrl": "/surat/laziz-pizza-sagrampura/order"
+                                }
+                            },
+                            "gold": [],
+                            "takeaway": [],
+                            "cardAction": {
+                                "text": "",
+                                "clickUrl": "/surat/laziz-pizza-sagrampura/order?contextual_menu_params=eyJkaXNoX3NlYXJjaCI6eyJ0aXRsZSI6IkJlc3QgaW4gUGl6emEiLCJkaXNoX2lkcyI6WyI2ODk4NyJdLCJjdWlzaW5lX2lkcyI6W119fQ%3D%3D",
+                                "clickActionDeeplink": ""
+                            },
+                            "distance": "1.7 km",
+                            "isPromoted": false,
+                            "promotedText": "",
+                            "trackingData": [],
+                            "allCTA": [],
+                            "promoOffer": "",
+                            "checkBulkOffers": true,
+                            "bulkOffers": [
+                                {
+                                    "text": "\u00e2\u0082\u00b9100 OFF",
+                                    "color": {
+                                        "tint": "500",
+                                        "type": "blue"
+                                    }
+                                }
+                            ],
+                            "isDisabled": false,
+                            "bottomContainers": []
+                        },
+                        {
+                            "type": "restaurant",
+                            "info": {
+                                "resId": 21323872,
+                                "name": "Pizza Hut",
+                                "image": {
+                                    "url": "https://b.zmtcdn.com/data/pictures/2/21323872/12bf01ba16e38e0e17a1b696fccc443b_o2_featured_v2.jpg?output-format=webp"
+                                },
+                                "o2FeaturedImage": {
+                                    "url": "https://b.zmtcdn.com/data/pictures/2/21323872/12bf01ba16e38e0e17a1b696fccc443b_o2_featured_v2.jpg?output-format=webp"
+                                },
+                                "rating": {
+                                    "has_fake_reviews": 0,
+                                    "aggregate_rating": "4.0",
+                                    "rating_text": "4.0",
+                                    "rating_subtitle": "Very Good",
+                                    "rating_color": "5BA829",
+                                    "votes": "1,728",
+                                    "subtext": "REVIEW",
+                                    "is_new": false
+                                },
+                                "ratingNew": {
+                                    "newlyOpenedObj": null,
+                                    "suspiciousReviewObj": null,
+                                    "ratings": {
+                                        "DINING": {
+                                            "rating_type": "DINING",
+                                            "rating": "3.9",
+                                            "reviewCount": "19",
+                                            "reviewTextSmall": "19 Reviews",
+                                            "subtext": "19 Dining Reviews",
+                                            "color": "#1C1C1C",
+                                            "ratingV2": "3.9",
+                                            "subtitle": "DINING",
+                                            "sideSubTitle": "Dining Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "600"
+                                            },
+                                            "newOnDining": false
+                                        },
+                                        "DELIVERY": {
+                                            "rating_type": "DELIVERY",
+                                            "rating": "4.0",
+                                            "reviewCount": "1,709",
+                                            "reviewTextSmall": "1,709 Reviews",
+                                            "subtext": "1,709 Delivery Reviews",
+                                            "color": "#E23744",
+                                            "ratingV2": "4.0",
+                                            "subtitle": "DELIVERY",
+                                            "sideSubTitle": "Delivery Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "700"
+                                            },
+                                            "newOnDelivery": false
+                                        }
+                                    }
+                                },
+                                "cft": {
+                                    "text": "\u00e2\u0082\u00b9300 for two"
+                                },
+                                "cfo": {
+                                    "text": "\u00e2\u0082\u00b9150 for one"
+                                },
+                                "locality": {
+                                    "name": "Vesu, Surat",
+                                    "address": "300, Vesu, Surat",
+                                    "localityUrl": "surat/vesu-restaurants"
+                                },
+                                "timing": {
+                                    "text": "",
+                                    "color": ""
+                                },
+                                "cuisine": [
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiODJcIl19Il0%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/pizza/",
+                                        "name": "Pizza"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNDBcIl19Il0%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/fast-food/",
+                                        "name": "Fast Food"
+                                    }
+                                ],
+                                "should_ban_ugc": false,
+                                "costText": {
+                                    "text": "\u00e2\u0082\u00b9150 for one"
+                                }
+                            },
+                            "order": {
+                                "deliveryTime": "30 min",
+                                "isServiceable": true,
+                                "hasOnlineOrdering": true,
+                                "actionInfo": {
+                                    "text": "Order Now",
+                                    "clickUrl": "/surat/pizza-hut-vesu/order"
+                                }
+                            },
+                            "gold": [],
+                            "takeaway": [],
+                            "cardAction": {
+                                "text": "",
+                                "clickUrl": "/surat/pizza-hut-vesu/order?contextual_menu_params=eyJkaXNoX3NlYXJjaCI6eyJ0aXRsZSI6IkJlc3QgaW4gUGl6emEiLCJkaXNoX2lkcyI6WyI2ODk4NyJdLCJjdWlzaW5lX2lkcyI6W119fQ%3D%3D",
+                                "clickActionDeeplink": ""
+                            },
+                            "distance": "4.6 km",
+                            "isPromoted": false,
+                            "promotedText": "",
+                            "trackingData": [],
+                            "allCTA": [],
+                            "promoOffer": "",
+                            "checkBulkOffers": true,
+                            "bulkOffers": [
+                                {
+                                    "text": "\u00e2\u0082\u00b9200 OFF",
+                                    "color": {
+                                        "tint": "500",
+                                        "type": "blue"
+                                    }
+                                }
+                            ],
+                            "isDisabled": false,
+                            "bottomContainers": []
+                        },
+                        {
+                            "type": "restaurant",
+                            "info": {
+                                "resId": 21732433,
+                                "name": "Spice King Sandwich",
+                                "image": {
+                                    "url": "https://b.zmtcdn.com/data/pictures/3/21732433/ef067d93bd355cb9cff6201f4f0cbd30_o2_featured_v2.jpg?output-format=webp"
+                                },
+                                "o2FeaturedImage": {
+                                    "url": "https://b.zmtcdn.com/data/pictures/3/21732433/ef067d93bd355cb9cff6201f4f0cbd30_o2_featured_v2.jpg?output-format=webp"
+                                },
+                                "rating": {
+                                    "has_fake_reviews": 0,
+                                    "aggregate_rating": "4.4",
+                                    "rating_text": "4.4",
+                                    "rating_subtitle": "Very Good",
+                                    "rating_color": "5BA829",
+                                    "votes": "325",
+                                    "subtext": "REVIEWS",
+                                    "is_new": false
+                                },
+                                "ratingNew": {
+                                    "newlyOpenedObj": null,
+                                    "suspiciousReviewObj": null,
+                                    "ratings": {
+                                        "DINING": {
+                                            "rating_type": "DINING",
+                                            "rating": "",
+                                            "reviewCount": "0",
+                                            "reviewTextSmall": "0 Reviews",
+                                            "subtext": "Does not offer Dining",
+                                            "color": "",
+                                            "ratingV2": "-",
+                                            "subtitle": "DINING",
+                                            "sideSubTitle": "Dining Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "100"
+                                            },
+                                            "textColorV2": {
+                                                "type": "green",
+                                                "tint": "500"
+                                            },
+                                            "newOnDining": false
+                                        },
+                                        "DELIVERY": {
+                                            "rating_type": "DELIVERY",
+                                            "rating": "4.4",
+                                            "reviewCount": "325",
+                                            "reviewTextSmall": "325 Reviews",
+                                            "subtext": "325 Delivery Reviews",
+                                            "color": "#E23744",
+                                            "ratingV2": "4.4",
+                                            "subtitle": "DELIVERY",
+                                            "sideSubTitle": "Delivery Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "700"
+                                            },
+                                            "newOnDelivery": false
+                                        }
+                                    }
+                                },
+                                "cft": {
+                                    "text": "\u00e2\u0082\u00b9250 for two"
+                                },
+                                "cfo": {
+                                    "text": "\u00e2\u0082\u00b9100 for one"
+                                },
+                                "locality": {
+                                    "name": "Katargam, Surat",
+                                    "address": "Plot 01, Shop 01, Ghanshyam Vihar Society, Singanpor, Katargam, Surat",
+                                    "localityUrl": "surat/katargam-restaurants"
+                                },
+                                "timing": {
+                                    "text": "",
+                                    "color": ""
+                                },
+                                "cuisine": [
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMzA0XCJdfSJd",
+                                        "url": "https://www.zomato.com/surat/restaurants/sandwich/",
+                                        "name": "Sandwich"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNDBcIl19Il0%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/fast-food/",
+                                        "name": "Fast Food"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiODJcIl19Il0%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/pizza/",
+                                        "name": "Pizza"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTY4XCJdfSJd",
+                                        "url": "https://www.zomato.com/surat/restaurants/burger/",
+                                        "name": "Burger"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTAyM1wiXX0iXQ%3D%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/rolls/",
+                                        "name": "Rolls"
+                                    }
+                                ],
+                                "should_ban_ugc": false,
+                                "costText": {
+                                    "text": "\u00e2\u0082\u00b9100 for one"
+                                }
+                            },
+                            "order": {
+                                "deliveryTime": "39 min",
+                                "isServiceable": true,
+                                "hasOnlineOrdering": true,
+                                "actionInfo": {
+                                    "text": "Order Now",
+                                    "clickUrl": "/surat/spice-king-sandwich-1-katargam/order"
+                                }
+                            },
+                            "gold": [],
+                            "takeaway": [],
+                            "cardAction": {
+                                "text": "",
+                                "clickUrl": "/surat/spice-king-sandwich-1-katargam/order?contextual_menu_params=eyJkaXNoX3NlYXJjaCI6eyJ0aXRsZSI6IkJlc3QgaW4gUGl6emEiLCJkaXNoX2lkcyI6WyI2ODk4NyJdLCJjdWlzaW5lX2lkcyI6W119fQ%3D%3D",
+                                "clickActionDeeplink": ""
+                            },
+                            "distance": "6.4 km",
+                            "isPromoted": false,
+                            "promotedText": "",
+                            "trackingData": [],
+                            "allCTA": [],
+                            "promoOffer": "",
+                            "checkBulkOffers": true,
+                            "bulkOffers": [
+                                {
+                                    "text": "30% OFF",
+                                    "color": {
+                                        "tint": "500",
+                                        "type": "blue"
+                                    }
+                                }
+                            ],
+                            "isDisabled": false,
+                            "bottomContainers": []
+                        },
+                        {
+                            "type": "restaurant",
+                            "info": {
+                                "resId": 21654542,
+                                "name": "Al - Baik",
+                                "image": {
+                                    "url": "https://b.zmtcdn.com/data/pictures/2/21654542/e4486605d821bace077211a76731aa8c_o2_featured_v2.jpg?output-format=webp"
+                                },
+                                "o2FeaturedImage": {
+                                    "url": "https://b.zmtcdn.com/data/pictures/2/21654542/e4486605d821bace077211a76731aa8c_o2_featured_v2.jpg?output-format=webp"
+                                },
+                                "rating": {
+                                    "has_fake_reviews": 0,
+                                    "aggregate_rating": "3.7",
+                                    "rating_text": "3.7",
+                                    "rating_subtitle": "Good",
+                                    "rating_color": "9ACD32",
+                                    "votes": "2,171",
+                                    "subtext": "REVIEWS",
+                                    "is_new": false
+                                },
+                                "ratingNew": {
+                                    "newlyOpenedObj": null,
+                                    "suspiciousReviewObj": null,
+                                    "ratings": {
+                                        "DINING": {
+                                            "rating_type": "DINING",
+                                            "rating": "",
+                                            "reviewCount": "0",
+                                            "reviewTextSmall": "0 Reviews",
+                                            "subtext": "Does not offer Dining",
+                                            "color": "",
+                                            "ratingV2": "-",
+                                            "subtitle": "DINING",
+                                            "sideSubTitle": "Dining Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "100"
+                                            },
+                                            "textColorV2": {
+                                                "type": "green",
+                                                "tint": "500"
+                                            },
+                                            "newOnDining": false
+                                        },
+                                        "DELIVERY": {
+                                            "rating_type": "DELIVERY",
+                                            "rating": "3.7",
+                                            "reviewCount": "2,171",
+                                            "reviewTextSmall": "2,171 Reviews",
+                                            "subtext": "2,171 Delivery Reviews",
+                                            "color": "#E23744",
+                                            "ratingV2": "3.7",
+                                            "subtitle": "DELIVERY",
+                                            "sideSubTitle": "Delivery Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "500"
+                                            },
+                                            "newOnDelivery": false
+                                        }
+                                    }
+                                },
+                                "cft": {
+                                    "text": "\u00e2\u0082\u00b9350 for two"
+                                },
+                                "cfo": {
+                                    "text": "\u00e2\u0082\u00b9150 for one"
+                                },
+                                "locality": {
+                                    "name": "Rander, Surat",
+                                    "address": "Shop 6, Gulzar Avenue, Opposite Sultaniya Gym Khana, Rander Road, Rander, Surat",
+                                    "localityUrl": "surat/rander-restaurants"
+                                },
+                                "timing": {
+                                    "text": "",
+                                    "color": ""
+                                },
+                                "cuisine": [
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTY4XCJdfSJd",
+                                        "url": "https://www.zomato.com/surat/restaurants/burger/",
+                                        "name": "Burger"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiODJcIl19Il0%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/pizza/",
+                                        "name": "Pizza"
+                                    }
+                                ],
+                                "should_ban_ugc": false,
+                                "costText": {
+                                    "text": "\u00e2\u0082\u00b9150 for one"
+                                }
+                            },
+                            "order": {
+                                "deliveryTime": "34 min",
+                                "isServiceable": true,
+                                "hasOnlineOrdering": true,
+                                "actionInfo": {
+                                    "text": "Order Now",
+                                    "clickUrl": "/surat/al-baik-2-rander/order"
+                                }
+                            },
+                            "gold": [],
+                            "takeaway": [],
+                            "cardAction": {
+                                "text": "",
+                                "clickUrl": "/surat/al-baik-2-rander/order?contextual_menu_params=eyJkaXNoX3NlYXJjaCI6eyJ0aXRsZSI6IkJlc3QgaW4gUGl6emEiLCJkaXNoX2lkcyI6WyI2ODk4NyJdLCJjdWlzaW5lX2lkcyI6W119fQ%3D%3D",
+                                "clickActionDeeplink": ""
+                            },
+                            "distance": "6 km",
+                            "isPromoted": false,
+                            "promotedText": "",
+                            "trackingData": [],
+                            "allCTA": [],
+                            "promoOffer": "",
+                            "checkBulkOffers": true,
+                            "bulkOffers": [
+                                {
+                                    "text": "\u00e2\u0082\u00b9100 OFF",
+                                    "color": {
+                                        "tint": "500",
+                                        "type": "blue"
+                                    }
+                                }
+                            ],
+                            "isDisabled": false,
+                            "bottomContainers": []
+                        },
+                        {
+                            "type": "restaurant",
+                            "info": {
+                                "resId": 22654912,
+                                "name": "Ajay's Cafe",
+                                "image": {
+                                    "url": "https://b.zmtcdn.com/data/pictures/2/22654912/082e5d55ddb64ef65fb52f6eaa57bb14_o2_featured_v2.jpg?output-format=webp"
+                                },
+                                "o2FeaturedImage": {
+                                    "url": "https://b.zmtcdn.com/data/pictures/2/22654912/082e5d55ddb64ef65fb52f6eaa57bb14_o2_featured_v2.jpg?output-format=webp"
+                                },
+                                "rating": {
+                                    "has_fake_reviews": 0,
+                                    "aggregate_rating": "3.8",
+                                    "rating_text": "3.8",
+                                    "rating_subtitle": "Good",
+                                    "rating_color": "9ACD32",
+                                    "votes": "25",
+                                    "subtext": "REVIEWS",
+                                    "is_new": false
+                                },
+                                "ratingNew": {
+                                    "newlyOpenedObj": null,
+                                    "suspiciousReviewObj": null,
+                                    "ratings": {
+                                        "DINING": {
+                                            "rating_type": "DINING",
+                                            "rating": "",
+                                            "reviewCount": "0",
+                                            "reviewTextSmall": "0 Reviews",
+                                            "subtext": "Does not offer Dining",
+                                            "color": "",
+                                            "ratingV2": "-",
+                                            "subtitle": "DINING",
+                                            "sideSubTitle": "Dining Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "100"
+                                            },
+                                            "textColorV2": {
+                                                "type": "green",
+                                                "tint": "500"
+                                            },
+                                            "newOnDining": false
+                                        },
+                                        "DELIVERY": {
+                                            "rating_type": "DELIVERY",
+                                            "rating": "3.8",
+                                            "reviewCount": "25",
+                                            "reviewTextSmall": "25 Reviews",
+                                            "subtext": "25 Delivery Reviews",
+                                            "color": "#E23744",
+                                            "ratingV2": "3.8",
+                                            "subtitle": "DELIVERY",
+                                            "sideSubTitle": "Delivery Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "600"
+                                            },
+                                            "newOnDelivery": false
+                                        }
+                                    }
+                                },
+                                "cft": {
+                                    "text": "\u00e2\u0082\u00b9200 for two"
+                                },
+                                "cfo": {
+                                    "text": "\u00e2\u0082\u00b9100 for one"
+                                },
+                                "locality": {
+                                    "name": "Sagrampura, Surat",
+                                    "address": "Shop 2, House 2/692, Ground Floor, Hira Building, Near Udhna Darwaja, Sagrampura, Surat",
+                                    "localityUrl": "surat/sagrampura-restaurants"
+                                },
+                                "timing": {
+                                    "text": "",
+                                    "color": ""
+                                },
+                                "cuisine": [
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiODJcIl19Il0%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/pizza/",
+                                        "name": "Pizza"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTY4XCJdfSJd",
+                                        "url": "https://www.zomato.com/surat/restaurants/burger/",
+                                        "name": "Burger"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNDBcIl19Il0%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/fast-food/",
+                                        "name": "Fast Food"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMjcwXCJdfSJd",
+                                        "url": "https://www.zomato.com/surat/restaurants/beverages/",
+                                        "name": "Beverages"
+                                    }
+                                ],
+                                "should_ban_ugc": false,
+                                "costText": {
+                                    "text": "\u00e2\u0082\u00b9100 for one"
+                                }
+                            },
+                            "order": {
+                                "deliveryTime": "35 min",
+                                "isServiceable": true,
+                                "hasOnlineOrdering": true,
+                                "actionInfo": {
+                                    "text": "Order Now",
+                                    "clickUrl": "/surat/ajays-cafe-sagrampura/order"
+                                }
+                            },
+                            "gold": [],
+                            "takeaway": [],
+                            "cardAction": {
+                                "text": "",
+                                "clickUrl": "/surat/ajays-cafe-sagrampura/order?contextual_menu_params=eyJkaXNoX3NlYXJjaCI6eyJ0aXRsZSI6IkJlc3QgaW4gUGl6emEiLCJkaXNoX2lkcyI6WyI2ODk4NyJdLCJjdWlzaW5lX2lkcyI6W119fQ%3D%3D",
+                                "clickActionDeeplink": ""
+                            },
+                            "distance": "1.5 km",
+                            "isPromoted": false,
+                            "promotedText": "",
+                            "trackingData": [],
+                            "allCTA": [],
+                            "promoOffer": "",
+                            "checkBulkOffers": true,
+                            "bulkOffers": [
+                                {
+                                    "text": "30% OFF",
+                                    "color": {
+                                        "tint": "500",
+                                        "type": "blue"
+                                    }
+                                }
+                            ],
+                            "isDisabled": false,
+                            "bottomContainers": []
+                        },
+                        {
+                            "type": "restaurant",
+                            "info": {
+                                "resId": 22223360,
+                                "name": "Ajay's",
+                                "image": {
+                                    "url": "https://b.zmtcdn.com/data/pictures/0/22223360/291dbe74f4e8663e09845a9139e143dd_o2_featured_v2.jpg?output-format=webp"
+                                },
+                                "o2FeaturedImage": {
+                                    "url": "https://b.zmtcdn.com/data/pictures/0/22223360/291dbe74f4e8663e09845a9139e143dd_o2_featured_v2.jpg?output-format=webp"
+                                },
+                                "rating": {
+                                    "has_fake_reviews": 0,
+                                    "aggregate_rating": "4.2",
+                                    "rating_text": "4.2",
+                                    "rating_subtitle": "Very Good",
+                                    "rating_color": "5BA829",
+                                    "votes": "84",
+                                    "subtext": "REVIEWS",
+                                    "is_new": false
+                                },
+                                "ratingNew": {
+                                    "newlyOpenedObj": null,
+                                    "suspiciousReviewObj": null,
+                                    "ratings": {
+                                        "DINING": {
+                                            "rating_type": "DINING",
+                                            "rating": "",
+                                            "reviewCount": "0",
+                                            "reviewTextSmall": "0 Reviews",
+                                            "subtext": "Does not offer Dining",
+                                            "color": "",
+                                            "ratingV2": "-",
+                                            "subtitle": "DINING",
+                                            "sideSubTitle": "Dining Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "100"
+                                            },
+                                            "textColorV2": {
+                                                "type": "green",
+                                                "tint": "500"
+                                            },
+                                            "newOnDining": false
+                                        },
+                                        "DELIVERY": {
+                                            "rating_type": "DELIVERY",
+                                            "rating": "4.2",
+                                            "reviewCount": "84",
+                                            "reviewTextSmall": "84 Reviews",
+                                            "subtext": "84 Delivery Reviews",
+                                            "color": "#E23744",
+                                            "ratingV2": "4.2",
+                                            "subtitle": "DELIVERY",
+                                            "sideSubTitle": "Delivery Ratings",
+                                            "bgColorV2": {
+                                                "type": "green",
+                                                "tint": "700"
+                                            },
+                                            "newOnDelivery": false
+                                        }
+                                    }
+                                },
+                                "cft": {
+                                    "text": "\u00e2\u0082\u00b9200 for two"
+                                },
+                                "cfo": {
+                                    "text": "\u00e2\u0082\u00b9100 for one"
+                                },
+                                "locality": {
+                                    "name": "Palanpore, Surat",
+                                    "address": "Shop-G/2, Raj Orion, Palanpur Jakatnaka, Ambika Nagar, Near Palanpur Naher, Near Palanpore, Surat",
+                                    "localityUrl": "surat/palanpore-restaurants"
+                                },
+                                "timing": {
+                                    "text": "",
+                                    "color": ""
+                                },
+                                "cuisine": [
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiODJcIl19Il0%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/pizza/",
+                                        "name": "Pizza"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMTY4XCJdfSJd",
+                                        "url": "https://www.zomato.com/surat/restaurants/burger/",
+                                        "name": "Burger"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiNDBcIl19Il0%3D",
+                                        "url": "https://www.zomato.com/surat/restaurants/fast-food/",
+                                        "name": "Fast Food"
+                                    },
+                                    {
+                                        "deeplink": "zomato://search?deeplink_filters=WyJ7XCJjb250ZXh0XCI6XCJhbGxcIn0iLCJ7XCJjdWlzaW5lX2lkXCI6W1wiMjcwXCJdfSJd",
+                                        "url": "https://www.zomato.com/surat/restaurants/beverages/",
+                                        "name": "Beverages"
+                                    }
+                                ],
+                                "should_ban_ugc": false,
+                                "costText": {
+                                    "text": "\u00e2\u0082\u00b9100 for one"
+                                }
+                            },
+                            "order": {
+                                "deliveryTime": "33 min",
+                                "isServiceable": true,
+                                "hasOnlineOrdering": true,
+                                "actionInfo": {
+                                    "text": "Order Now",
+                                    "clickUrl": "/surat/ajays-palanpore/order"
+                                }
+                            },
+                            "gold": [],
+                            "takeaway": [],
+                            "cardAction": {
+                                "text": "",
+                                "clickUrl": "/surat/ajays-palanpore/order?contextual_menu_params=eyJkaXNoX3NlYXJjaCI6eyJ0aXRsZSI6IkJlc3QgaW4gUGl6emEiLCJkaXNoX2lkcyI6WyI2ODk4NyJdLCJjdWlzaW5lX2lkcyI6W119fQ%3D%3D",
+                                "clickActionDeeplink": ""
+                            },
+                            "distance": "6.9 km",
+                            "isPromoted": false,
+                            "promotedText": "",
+                            "trackingData": [],
+                            "allCTA": [],
+                            "promoOffer": "",
+                            "checkBulkOffers": true,
+                            "bulkOffers": [
+                                {
+                                    "text": "30% OFF",
+                                    "color": {
+                                        "tint": "500",
+                                        "type": "blue"
+                                    }
+                                }
+                            ],
+                            "isDisabled": false,
+                            "bottomContainers": []
+                        }
+                    ],
+                    "SECTION_SEARCH_META_INFO": {
+                        "searchMetaData": {
+                            "previousSearchParams": "{\"PreviousSearchFilter\":[\"{\\\"category_context\\\":\\\"delivery_home\\\"}\",\"\",\"{\\\"universal_dish_ids\\\":[\\\"68987\\\"]}\"]}",
+                            "postbackParams": "{\"processed_chain_ids\":[18575885,3800495,22338304,20041278,3800017,21732433,21654542,22654912,22223360],\"shown_res_count\":9}",
+                            "totalResults": 504,
+                            "hasMore": true,
+                            "getInactive": false,
+                            "filterInfo": {
+                                "railFilters": [
+                                    {
+                                        "filterType": "category_sheet",
+                                        "filterValue": "delivery_home",
+                                        "isHidden": true,
+                                        "isApplied": true,
+                                        "postKey": "{\"category_context\":\"delivery_home\"}",
+                                        "name": "Delivery"
+                                    },
+                                    {
+                                        "filterType": "universal_dish_id",
+                                        "filterValue": "68987",
+                                        "isApplied": true,
+                                        "postKey": "{\"universal_dish_ids\":[\"68987\"]}",
+                                        "name": "Pizza"
+                                    },
+                                    {
+                                        "filterType": "meta_filter",
+                                        "filterValue": "100354",
+                                        "postKey": "{\"meta_filter\":100354}",
+                                        "name": "Pure Veg"
+                                    },
+                                    {
+                                        "filterType": "cuisine_modal",
+                                        "filterValue": "cuisine_modal",
+                                        "modalKey": "cuisine_modal_modal",
+                                        "name": "Cuisines"
+                                    }
+                                ],
+                                "modalFilters": {
+                                    "verticalTabs": [
+                                        {
+                                            "name": "Sort by",
+                                            "key": "sort_modal"
+                                        },
+                                        {
+                                            "name": "Cuisines",
+                                            "key": "cuisine_modal"
+                                        },
+                                        {
+                                            "name": "Rating",
+                                            "key": "rating_modal"
+                                        },
+                                        {
+                                            "name": "Cost per person",
+                                            "key": "cfo_modal"
+                                        },
+                                        {
+                                            "name": "More filters",
+                                            "key": "more_filters_modal"
+                                        }
+                                    ],
+                                    "verticalTabsValue": {
+                                        "sort_modal": [
+                                            {
+                                                "filterType": "sort",
+                                                "filterValue": "popularity_desc",
+                                                "isApplied": true,
+                                                "isDefault": true,
+                                                "postKey": "{\"sort\":\"popularity_desc\"}",
+                                                "name": "Popularity"
+                                            },
+                                            {
+                                                "filterType": "sort",
+                                                "filterValue": "rating_desc",
+                                                "postKey": "{\"sort\":\"rating_desc\"}",
+                                                "name": "Rating: High to Low"
+                                            },
+                                            {
+                                                "filterType": "sort",
+                                                "filterValue": "cost_asc",
+                                                "postKey": "{\"sort\":\"cost_asc\"}",
+                                                "name": "Cost: Low to High"
+                                            },
+                                            {
+                                                "filterType": "sort",
+                                                "filterValue": "cost_desc",
+                                                "postKey": "{\"sort\":\"cost_desc\"}",
+                                                "name": "Cost: High to Low"
+                                            }
+                                        ],
+                                        "cuisine_modal": [],
+                                        "rating_modal": [
+                                            {
+                                                "filterType": "rating",
+                                                "filterValue": "5.0",
+                                                "postKey": "{\"rating\":[5]}"
+                                            },
+                                            {
+                                                "filterType": "rating",
+                                                "filterValue": "4.5",
+                                                "postKey": "{\"rating\":[4.5]}"
+                                            },
+                                            {
+                                                "filterType": "rating",
+                                                "filterValue": "4.0",
+                                                "postKey": "{\"rating\":[4]}"
+                                            },
+                                            {
+                                                "filterType": "rating",
+                                                "filterValue": "3.5",
+                                                "postKey": "{\"rating\":[3.5]}"
+                                            },
+                                            {
+                                                "filterType": "rating",
+                                                "filterValue": "0.0",
+                                                "postKey": "{\"rating\":[0]}"
+                                            }
+                                        ],
+                                        "cfo_modal": [],
+                                        "more_filters_modal": []
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "SECTION_BREADCRUMBS_INFO": [
+                        {
+                            "title": "Home",
+                            "url": "https://www.zomato.com"
+                        },
+                        {
+                            "title": "India",
+                            "url": "https://www.zomato.com/india"
+                        },
+                        {
+                            "title": "Surat",
+                            "url": "https://www.zomato.com/surat/restaurants"
+                        },
+                        {
+                            "title": "Pizza Restaurants",
+                            "url": ""
+                        }
+                    ],
+                    "SECTION_BOTTOM_SHEET": [
+                        {
+                            "key": "delivery",
+                            "name": "Delivery",
+                            "filter": {
+                                "filterType": "category_sheet",
+                                "filterValue": "delivery",
+                                "postKey": "{\"category_context\":\"delivery\"}"
+                            }
+                        },
+                        {
+                            "key": "go_out",
+                            "name": "Go Out",
+                            "filter": {
+                                "filterType": "category_sheet",
+                                "filterValue": "go_out",
+                                "postKey": "{\"category_context\":\"go_out\"}"
+                            }
+                        }
+                    ]
+                },
+                "trackingDataLogin": {
+                    "googleAdsPayload": {
+                        "mobileProfileIconClick": {
+                            "eventName": "conversion",
+                            "payload": {
+                                "send_to": "AW-958674130/gEmzCLCZwfABENLpkMkD"
+                            }
+                        },
+                        "loginClick": {
+                            "eventName": "conversion",
+                            "payload": {
+                                "send_to": "AW-958674130/MOW8CIO6-uwBENLpkMkD"
+                            }
+                        },
+                        "signupClick": {
+                            "eventName": "conversion",
+                            "payload": {
+                                "send_to": "AW-958674130/M4gKCJi9-uwBENLpkMkD"
+                            }
+                        },
+                        "signupSuccess": {
+                            "eventName": "conversion",
+                            "payload": {
+                                "send_to": "AW-958674130/NWiMCPrDne0BENLpkMkD"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "singleJob": {},
+        "goldSubscriptionAgreement": {
+            "pageTitle": ""
+        },
+        "zoomBackgrounds": {},
+        "country": {},
+        "tablePostBooking": {},
+        "city": {},
+        "gold": {
+            "plans": [],
+            "customSectionsForCity": [],
+            "orderingRestaurants": [],
+            "dineoutRestaurants": [],
+            "faqs": [],
+            "constants": {
+                "planSectionHeading": "",
+                "faqHeading": "",
+                "aboutGoldText": "",
+                "goldLogoSrc": ""
+            }
+        },
+        "feedingPhilippines": {},
+        "feedingIndonesia": {},
+        "talentHub": {},
+        "dining": {
+            "cartUi": {
+                "isCheckboxClicked": false,
+                "isUserClicked": false
+            }
+        },
+        "scanner": {},
+        "cupcake": {},
+        "partnershipInit": {},
+        "paymentStatus": {},
+        "planPage": {
+            "benefitsData": []
+        },
+        "dotePdp": {},
+        "doteHome": {},
+        "familyPlanPage": {
+            "familyPlanData": []
+        },
+        "orderCartProgress": {
+            "currentState": "CART_IDLE"
+        },
+        "financialInformation": {},
+        "investorRelations": {},
+        "investorRelationsV2": {},
+        "goldMarketingPage": {
+            "mainText": "",
+            "bottomText": "",
+            "headerText": "",
+            "oneLink": ""
+        },
+        "agentSearch": {
+            "selectedRes": null,
+            "selectedDishes": null,
+            "disableResSelection": false,
+            "disableDishSelection": false,
+            "isMultiSelectOn": true
+        },
+        "agentRestaurant": {
+            "resItems": null,
+            "disabledMenuItemSelection": false,
+            "lastAddedItemData": null,
+            "orderData": null
+        },
+        "diningPay": {},
+        "bloggers": {
+            "bannerData": [],
+            "snippetData": [],
+            "formData": []
+        },
+        "neighbourhoods": {},
+        "resAdminToolkit": {},
+        "individualPhotoPage": {},
+        "openGiftCard": {},
+        "proPage": {},
+        "zopayStoryUploader": {},
+        "orderShare": {
+            "riderDetails": {},
+            "resDetails": {},
+            "userDetails": {},
+            "deliveryState": "",
+            "orderDeliveredSnippet": {},
+            "orderRejectedSnippet": {},
+            "mapSection": {},
+            "resName": "",
+            "hashed_tab_id": "",
+            "resId": 0,
+            "headerData": {},
+            "mapSectionStaticData": {},
+            "orderId": 0,
+            "linkExpiredSnippet": {}
+        },
+        "giftCard": {},
+        "zLiveHomePageReducer": {},
+        "zLiveCartReducer": {
+            "packagesData": [],
+            "paymentSdkData": {},
+            "paymentKitStates": {}
+        },
+        "zLiveModalReducer": {
+            "type": null,
+            "data": null
+        },
+        "zLiveV2PageReducer": {},
+        "zLiveV2CartReducer": {
+            "packagesData": [],
+            "seatsIoData": null
+        },
+        "zLiveV2ModalReducer": {
+            "type": null,
+            "data": null
+        },
+        "zLiveV2ZpaykitReducer": {
+            "paymentSdkData": {},
+            "paymentKitStates": {},
+            "buildCartApiResponse": {}
+        },
+        "zLiveV2ErrorReducer": {
+            "isError": false
+        },
+        "zLiveV2CustomerDetailsReducer": {
+            "customerDetailsForm": {
+                "fullName": {
+                    "value": "",
+                    "isError": false,
+                    "isTriggerError": false
+                },
+                "mobileNum": {
+                    "value": "",
+                    "isError": false,
+                    "isTriggerError": false
+                },
+                "email": {
+                    "value": "",
+                    "isError": false,
+                    "isTriggerError": false
+                },
+                "addressLine1": {
+                    "value": "",
+                    "isError": false,
+                    "isTriggerError": false
+                },
+                "addressLine2": {
+                    "value": "",
+                    "isError": false,
+                    "isTriggerError": false
+                },
+                "cityPincode": {
+                    "value": "",
+                    "isError": false,
+                    "isTriggerError": false
+                },
+                "cityName": {
+                    "value": "",
+                    "isError": false,
+                    "isTriggerError": false
+                },
+                "stateId": {
+                    "value": "",
+                    "isTriggerError": false
+                },
+                "stateName": {
+                    "value": "",
+                    "isTriggerError": false
+                },
+                "withPet": {
+                    "value": true,
+                    "isTriggerError": false
+                },
+                "petName": {
+                    "value": "",
+                    "isError": false,
+                    "isTriggerError": false
+                },
+                "petBreed": {
+                    "value": "",
+                    "isError": false,
+                    "isTriggerError": false
+                },
+                "petBirthDate": {
+                    "value": "",
+                    "isError": false,
+                    "isTriggerError": false
+                },
+                "formType": {
+                    "value": ""
+                }
+            }
+        },
+        "irctcPartnership": {},
+        "campaigns": {}
+    },
+    "blogData": {
+        "blogs": [],
+        "error": null,
+        "isfetching": null
+    },
+    "pageUrlMappings": {
+        "/surat/delivery/dish-pizza": {
+            "name": "search",
+            "pageTitle": "Best Pizza Delivery Restaurants in Surat | Order Online",
+            "pageDescription": "Order Pizza online in Surat, check reviews and ratings, and enjoy quick delivery from top restaurants. Find the perfect Pizza for any occasion. Order now!",
+            "pageUrl": "/surat/delivery/dish-pizza",
+            "title": "Best Pizza Delivery Restaurants in Surat | Order Online",
+            "isNoIndex": false,
+            "ogTitle": "Best Pizza Delivery Restaurants in Surat | Order Online",
+            "ogDescription": "Order Pizza online in Surat, check reviews and ratings, and enjoy quick delivery from top restaurants. Find the perfect Pizza for any occasion. Order now!",
+            "ogPageUrl": "/surat/delivery/dish-pizza",
+            "subType": "delivery",
+            "isMobile": 0,
+            "isTablet": 0,
+            "isOAuthV2Enabled": false,
+            "useAuthSdkForLogin": true,
+            "useAuthSdkForLogout": false,
+            "gaPageType": "Search"
+        }
+    },
+    "careers": {
+        "departments": []
+    },
+    "allJobs": {
+        "openings": [],
+        "filters": []
+    },
+    "department": {},
+    "aboutus": {
+        "leadershipData": []
+    },
+    "sneakpeek": {},
+    "apiState": {},
+    "entities": {
+        "REVIEWS": {},
+        "IMAGES": {},
+        "VIDEOS": {},
+        "REVIEW_COMMENTS": {},
+        "REVIEW_REPLIES": {},
+        "PHOTO_COMMENTS": {},
+        "POSITIVE_TAGS": {},
+        "NEGATIVE_TAGS": {},
+        "RATING": {},
+        "EVENTS": {},
+        "AD_BANNERS": {},
+        "RESTAURANTS": {},
+        "COLLECTIONS": {},
+        "ORDER": {},
+        "ADDRESSES": {},
+        "USER": {},
+        "PENDING_REVIEW": {},
+        "CDNG_ORDER": {},
+        "DOTE_ORDER": {},
+        "ZLIVE_EVENTS": {}
+    },
+    "user": {
+        "is_admin_user": false,
+        "admin_access": [],
+        "admin_links": []
+    },
+    "uiLogic": {
+        "isPreciseLocationBannerOpen": true,
+        "searchPageMounted": false,
+        "isUniversalLocationWithBannerModalOpen": false,
+        "isUniversalLocationModalWithDishCardOpen": false,
+        "mountPartnershipPreciseLocationModal": true,
+        "universalLMDishCard": {},
+        "promoBlockerOnPageLoadAllowed": false
+    },
+    "location": {
+        "currentLocation": {
+            "addressId": 0,
+            "entityId": 38,
+            "entityType": "city",
+            "locationType": "",
+            "isOrderLocation": 1,
+            "cityId": 38,
+            "latitude": "21.1700000000000000",
+            "longitude": "72.8300000000000000",
+            "userDefinedLatitude": 21.17,
+            "userDefinedLongitude": 72.83,
+            "entityName": "Surat",
+            "orderLocationName": "Surat",
+            "cityName": "Surat",
+            "countryId": 1,
+            "countryName": "India",
+            "displayTitle": "Surat",
+            "o2Serviceable": true,
+            "placeId": "12193",
+            "cellId": "4314534470142132224",
+            "deliverySubzoneId": 12193,
+            "placeType": "DSZ",
+            "placeName": "Surat",
+            "isO2City": true,
+            "fetchFromGoogle": false,
+            "fetchedFromCookie": false,
+            "locationPrompt": [],
+            "isO2OnlyCity": false,
+            "addressBlocker": 0,
+            "address_template": [],
+            "otherRestaurantsUrl": ""
+        }
+    },
+    "gAds": [],
+    "footer": {
+        "languages": [
+            {
+                "name": "English",
+                "value": "en"
+            },
+            {
+                "name": "T\u00c3\u00bcrk\u00c3\u00a7e",
+                "value": "tr"
+            },
+            {
+                "name": "\u00e0\u00a4\u00b9\u00e0\u00a4\u00bf\u00e0\u00a4\u0082\u00e0\u00a4\u00a6\u00e0\u00a5\u0080",
+                "value": "hi"
+            },
+            {
+                "name": "Portugu\u00c3\u00aas (BR)",
+                "value": "pt_br"
+            },
+            {
+                "name": "Indonesian",
+                "value": "id"
+            },
+            {
+                "name": "Portugu\u00c3\u00aas (PT)",
+                "value": "pt"
+            },
+            {
+                "name": "Espa\u00c3\u00b1ol",
+                "value": "es"
+            },
+            {
+                "name": "\u00c4\u008ce\u00c5\u00a1tina",
+                "value": "cs"
+            },
+            {
+                "name": "Sloven\u00c4\u008dina",
+                "value": "sk"
+            },
+            {
+                "name": "Polish",
+                "value": "pl"
+            },
+            {
+                "name": "Italian",
+                "value": "it"
+            },
+            {
+                "name": "Vietnamese",
+                "value": "vi"
+            }
+        ],
+        "selectedLanguage": {
+            "name": "English",
+            "value": "en"
+        },
+        "linksData": {
+            "aboutusContent": [
+                {
+                    "label": "Who We Are",
+                    "link": "https://www.zomato.com/who-we-are"
+                },
+                {
+                    "label": "Blog",
+                    "link": "https://blog.zomato.com/"
+                },
+                {
+                    "label": "Work With Us",
+                    "link": "https://www.zomato.com/careers"
+                },
+                {
+                    "label": "Investor Relations",
+                    "link": "https://www.zomato.com/investor-relations"
+                },
+                {
+                    "label": "Report Fraud",
+                    "link": "https://www.zomato.com/report-fraud"
+                },
+                {
+                    "label": "Press Kit",
+                    "link": "https://blog.zomato.com/press-kit"
+                },
+                {
+                    "label": "Contact Us",
+                    "link": "https://www.zomato.com/contact"
+                }
+            ],
+            "learnMoreContent": [
+                {
+                    "label": "Privacy",
+                    "link": "https://www.zomato.com/privacy"
+                },
+                {
+                    "label": "Security",
+                    "link": "https://www.zomato.com/security"
+                },
+                {
+                    "label": "Terms",
+                    "link": "https://www.zomato.com/conditions"
+                }
+            ],
+            "restaurantsContent": [
+                {
+                    "label": "Partner With Us",
+                    "link": "https://www.zomato.com/partner-with-us/new/"
+                },
+                {
+                    "label": "Apps For You",
+                    "link": "https://play.google.com/store/apps/details?id=com.application.services.partner&hl=en_IN&gl=US"
+                }
+            ],
+            "countries": [
+                {
+                    "id": 1,
+                    "name": "India",
+                    "value": "india"
+                },
+                {
+                    "id": 14,
+                    "name": "Australia",
+                    "value": "australia"
+                },
+                {
+                    "id": 30,
+                    "name": "Brazil",
+                    "value": "brazil"
+                },
+                {
+                    "id": 37,
+                    "name": "Canada",
+                    "value": "canada"
+                },
+                {
+                    "id": 42,
+                    "name": "Chile",
+                    "value": "chile"
+                },
+                {
+                    "id": 54,
+                    "name": "Czech Republic",
+                    "value": "czechrepublic"
+                },
+                {
+                    "id": 94,
+                    "name": "Indonesia",
+                    "value": "indonesia"
+                },
+                {
+                    "id": 97,
+                    "name": "Ireland",
+                    "value": "ireland"
+                },
+                {
+                    "id": 99,
+                    "name": "Italy",
+                    "value": "italy"
+                },
+                {
+                    "id": 112,
+                    "name": "Lebanon",
+                    "value": "lebanon"
+                },
+                {
+                    "id": 123,
+                    "name": "Malaysia",
+                    "value": "malaysia"
+                },
+                {
+                    "id": 148,
+                    "name": "New Zealand",
+                    "value": "newzealand"
+                },
+                {
+                    "id": 162,
+                    "name": "Philippines",
+                    "value": "philippines"
+                },
+                {
+                    "id": 163,
+                    "name": "Poland",
+                    "value": "poland"
+                },
+                {
+                    "id": 164,
+                    "name": "Portugal",
+                    "value": "portugal"
+                },
+                {
+                    "id": 166,
+                    "name": "Qatar",
+                    "value": "qatar"
+                },
+                {
+                    "id": 184,
+                    "name": "Singapore",
+                    "value": "singapore"
+                },
+                {
+                    "id": 185,
+                    "name": "Slovakia",
+                    "value": "slovakia"
+                },
+                {
+                    "id": 189,
+                    "name": "South Africa",
+                    "value": "southafrica"
+                },
+                {
+                    "id": 191,
+                    "name": "Sri Lanka",
+                    "value": "srilanka"
+                },
+                {
+                    "id": 208,
+                    "name": "Turkey",
+                    "value": "turkey"
+                },
+                {
+                    "id": 214,
+                    "name": "UAE",
+                    "value": "uae"
+                },
+                {
+                    "id": 215,
+                    "name": "United Kingdom",
+                    "value": "uk"
+                },
+                {
+                    "id": 216,
+                    "name": "USA",
+                    "value": "usa"
+                }
+            ],
+            "enterpriseContent": [
+                {
+                    "label": "Zomato For Enterprise",
+                    "link": "https://www.zomato.com/enterprise-solutions"
+                }
+            ],
+            "zomaverseContent": [
+                {
+                    "label": "Zomato",
+                    "link": "https://www.zomato.com/"
+                },
+                {
+                    "label": "Blinkit",
+                    "link": "https://www.blinkit.com/"
+                },
+                {
+                    "label": "District",
+                    "link": "https://www.district.in/"
+                },
+                {
+                    "label": "Feeding India",
+                    "link": "https://www.feedingindia.org/"
+                },
+                {
+                    "label": "Hyperpure",
+                    "link": "https://www.hyperpure.com/"
+                },
+                {
+                    "label": "Zomato Live",
+                    "link": "https://www.zomato.com/live"
+                },
+                {
+                    "label": "Zomaland",
+                    "link": "https://www.zomato.com/zomaland"
+                },
+                {
+                    "label": "Weather Union",
+                    "link": "https://www.weatherunion.com/"
+                }
+            ]
+        },
+        "footerDataArray": {
+            "ABOUT_US": "About Zomato",
+            "ZOMAVERSE": "Zomaverse",
+            "FOR_RESTAURANTS": "For Restaurants",
+            "LEARN_MORE": "Learn More",
+            "SOCIAL_LINKS": "Social links"
+        },
+        "disclaimerText": "By continuing past this page, you agree to our Terms of Service, Cookie Policy, Privacy Policy and Content Policies. All trademarks are properties of their respective owners. 2008-2026 \u00c2\u00a9 Zomato\u00e2\u0084\u00a2 Ltd. All rights reserved."
+    },
+    "langKeys": {
+        "SEARCH_HERE": "Search here",
+        "FILTERS": "Filters",
+        "APPLY": "Apply",
+        "ERROR_LOAD_SEARCH_RESULTS": "Failed to load search results",
+        "ANY": "Any",
+        "MINIMUM_COST": "Minimum Cost",
+        "MAXIMUM_COST": "Maximum Cost",
+        "COST_FOR_TWO": "Cost for two",
+        "COST_PER_PERSON": "Cost per person",
+        "RATING": "Rating",
+        "NO_RESULT_TEXT": "Sorry! We couldn't find any results. Please try again with fewer filters",
+        "BACK_TO_HOME": "Back to home",
+        "CLEAR_ALL": "Clear all",
+        "RETRY_LOADING_BUTTON_CAPTION": "Retry Loading",
+        "CHOOSE_ONE": "Choose one",
+        "OPEN_APP_MODAL_TITLE": "Open this page in the App",
+        "OPEN_APP_MODAL_DESCRIPTION": "Switch to the app for more offers, live order tracking and more.",
+        "OPEN_APP_MODAL_CLICK_ACTION_TEXT": "Use the App",
+        "OPEN_APP_MODAL_CLOSE_ACTION_TEXT": "Not Now",
+        "USE_APP_TEXT": "Use App",
+        "VIEW_ALL_RESTAURANTS": "Explore other restaurants",
+        "NO_RESULTS_FOUND": "Sorry, no results found",
+        "EMPTY_STATE_DELIVERY": "No restaurants deliver to your current location at this time",
+        "EMPTY_STATE_TAKEAWAY": "No pickup restaurants available for your current location at this time",
+        "EMPTY_STATE_FILTERS_APPLIED": "Try again with fewer filters",
+        "END_OF_SEARCH_TEXT": "End of search results",
+        "END_OF_SEARCH_SUBTEXT": "Explore more popular restaurants below",
+        "NO_SEARCH_RESULT_FOUND": "We could not understand what you mean, try rephrasing the query.",
+        "TRENDING_SEARCHES": "Trending Searches",
+        "NO_TRENDING_SEARCH": "No results found for Trending Searches",
+        "TOP_RESTAURANTS": "Top Restaurants",
+        "SEARCH_PLACEHOLDER": "Search for restaurant, cuisine or a dish",
+        "DETECT_LOCATION": "Detect current location",
+        "DETECT_LOCATION_SUBTITLE": "Using GPS",
+        "ADD_ADDRESS": "Add address",
+        "SAVED_ADDRESSES": "Saved Addresses",
+        "POPULAR_LOCATIONS": "Popular Locations",
+        "LOCATION_NO_RESULT_SUB": "Check for spelling errors or search for a nearby location",
+        "LOCATION_NO_RESULT": "No results found",
+        "SEARCH_MODAL_MOBILE_VIEW_TITLE": "Select location",
+        "GEO_LOCATION_NO_BROWSER_SUPPORT": "Seems like, Your browser does not support Geolocation.",
+        "GEO_LOCATION_PERMISSION_DENIED": "Please enable location permission from settings and try again!",
+        "GEO_LOCATION_POSITION_UNAVAILABLE": "We can't locate your position, please try again!",
+        "GEO_LOCATION_TIMEOUT": "Request for location has timed out!",
+        "GEO_LOCATION_UNKNOWN_ERROR": "An unknown error occurred, Please try again!",
+        "GEO_LOCATION_DEFAULT_ERROR": "An unknown error occurred, Please try again!",
+        "PROFILE_LINK_NAME": "Profile",
+        "REVIEWS_LINK_NAME": "Reviews",
+        "SETTINGS_LINK_NAME": "Settings",
+        "LOGOUT_LINK_NAME": "Log out",
+        "LOGIN_FAILED_TITLE": "Login Failed",
+        "SIGNUP_FAILED_TITLE": "Signup Failed",
+        "OTP_VERIFICATION_TITLE": "Enter OTP",
+        "LOGIN_TITLE": "Log in",
+        "SIGNUP_TITLE": "Sign up",
+        "SIGNUP_NAME_ERROR_MESSAGE": "Please enter a valid name",
+        "SIGNUP_EMPTY_EMAIL_ERROR_MESSAGE": "Please enter an email",
+        "SIGNUP_INVALID_EMAIL_ERROR_MESSAGE": "Invalid Email id",
+        "SIGNUP_PHONE_ERROR_MESSAGE": "Please enter phone number",
+        "SIGNUP_FULL_NAME_LABEL": "Full Name",
+        "SIGNUP_EMAIL_LABEL": "Email",
+        "SIGNUP_PHONE_LABEL": "Phone number",
+        "TERMS_OF_SERVICE_TEXT": "Terms of Service",
+        "PRIVACY_POLICY_TEXT": "Privacy Policy",
+        "CONTENT_POLICIES": "Content Policies",
+        "AGREE_TO_ZOMATO_POLICY_TEXT": "I agree to Zomato's {0}, {1} and {2}",
+        "CREATE_ACCOUNT_BUTTON_TEXT": "Create account",
+        "ALREADY_HAVE_AN_ACCOUNT_TEXT": "Already have an account? {0}",
+        "LOGIN_WITH_PHONE_ERROR": "Login with Phone number is not currently available",
+        "NEW_TO_ZOMATO_TEXT": "New to Zomato?",
+        "SEND_OTP_TEXT": "Send OTP",
+        "ERROR_MESSAAGE_BOX_TRY_OTHER_METHODS_TEXT": "Try using other methods",
+        "ERROR_MESSAAGE_BOX_SKIP_FOR_NOW_TEXT": "Skip for now",
+        "NEW_OTP_HAS_BEEN_SENT_TEXT": "A new OTP has been sent",
+        "NOT_RECEIVED_OTP_TEXT": "Didn't receive OTP?",
+        "RESEND_NOW_TEXT": "Resend Now",
+        "TERMINATE_VERIFICATION_TEXT": "Are you sure you want to terminate the verification?",
+        "YES_BUTTON_TEXT": "Yes",
+        "NO_BUTTON_TEXT": "No",
+        "CONTINUE_WITH_GOOGLE_BUTTON_TEXT": "Continue with Google",
+        "ERROR_OCCURED_TEXT": "Error occurred",
+        "OR_TEXT": "or",
+        "OTP_TEXT_BOX_LABEL": "OTP",
+        "OTP_TEXT_BOX_PROCEED_BUTTON": "Proceed",
+        "OTP_NOT_RECEIVED_TEXT": "Not received OTP? ",
+        "COOKIE_BANNER_TEXT": "By using this site you agree to Zomato&apos;s use of cookies to give you a personalised experience. Please read the <a href='/cookiepolicy' target='_blank'> cookie policy </a> for more information or to delete/block them."
+    },
+    "deviceSpecificInfo": {
+        "browser": {
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+            "name": "Chrome",
+            "version": "148.0.0.0",
+            "platform": "windows"
+        }
+    },
+    "pageBlockerInfo": {},
+    "fullPageAds": {
+        "pageViews": [],
+        "adVisible": false
+    },
+    "networkState": {
+        "isOnline": -1
+    },
+    "fetchConfigs": {
+        "headers": {}
+    },
+    "hrefLangInfo": [
+        {
+            "link": "https://www.zomato.com/surat/delivery/dish-pizza",
+            "hreflang": "en-in",
+            "isSelected": true
+        },
+        {
+            "link": "https://www.zomato.com/hi/surat/delivery/dish-pizza",
+            "hreflang": "hi-in",
+            "isSelected": false
+        },
+        {
+            "link": "https://www.zomato.com/bn/surat/delivery/dish-pizza",
+            "hreflang": "bn-in",
+            "isSelected": false
+        },
+        {
+            "link": "https://www.zomato.com/te/surat/delivery/dish-pizza",
+            "hreflang": "te-in",
+            "isSelected": false
+        },
+        {
+            "link": "https://www.zomato.com/ta/surat/delivery/dish-pizza",
+            "hreflang": "ta-in",
+            "isSelected": false
+        },
+        {
+            "link": "https://www.zomato.com/kn/surat/delivery/dish-pizza",
+            "hreflang": "kn-in",
+            "isSelected": false
+        },
+        {
+            "link": "https://www.zomato.com/mr/surat/delivery/dish-pizza",
+            "hreflang": "mr-in",
+            "isSelected": false
+        },
+        {
+            "link": "https://www.zomato.com/gu/surat/delivery/dish-pizza",
+            "hreflang": "gu-in",
+            "isSelected": false
+        },
+        {
+            "link": "https://www.zomato.com/pa/surat/delivery/dish-pizza",
+            "hreflang": "pa-in",
+            "isSelected": false
+        },
+        {
+            "link": "https://www.zomato.com/ml/surat/delivery/dish-pizza",
+            "hreflang": "ml-in",
+            "isSelected": false
+        },
+        {
+            "link": "https://www.zomato.com/or/surat/delivery/dish-pizza",
+            "hreflang": "or-in",
+            "isSelected": false
+        },
+        {
+            "link": "https://www.zomato.com/hi-en/surat/delivery/dish-pizza",
+            "hreflang": "hi-en-in",
+            "isSelected": false
+        },
+        {
+            "link": "https://www.zomato.com/surat/delivery/dish-pizza",
+            "hreflang": "x-default",
+            "isSelected": false
+        }
+    ],
+    "pageConfig": {
+        "showLocationBannerAutoPopup": false,
+        "locationBannerAutoDetectLoc": true,
+        "locationBannerDisableClose": false,
+        "showNewCityPage": false,
+        "showNewHeader": true,
+        "cacheMeta": {
+            "cacheable": false,
+            "max-age": 172800,
+            "trackingData": {
+                "identifier": "38"
+            }
+        },
+        "hideCookieBanner": true,
+        "showRatingV2": true
+    },
+    "partnershipLoginModal": {
+        "isVisible": false
+    },
+    "partnershipLoginOptionModal": {
+        "isVisible": false
+    },
+    "doesNotDeliverModal": {
+        "isVisible": false
+    },
+    "backButton": {
+        "showLoadingState": false
+    },
+    "renderingStrategy": {
+        "name": "ssr"
+    }
+}

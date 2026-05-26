@@ -1,0 +1,60 @@
+[
+    {
+        "@context": "http://schema.org",
+        "@type": "WebSite",
+        "name": "Zomato",
+        "url": "https://www.zomato.com"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Chili's Grill & Bar",
+        "url": "/ahmedabad/chilis-grill-bar-vastrapur",
+        "openingHours": "11am – 12midnight (Today)",
+        "hasmap": "https://maps.zomato.com/php/staticmap?center=23.0400000000,72.5300000000&maptype=zomato&markers=23.0400000000,72.5300000000,pin_res32&sensor=false&scale=2&zoom=16&language=en&size=240x150&size=400x240",
+        "menu": "/ahmedabad/chilis-grill-bar-vastrapur/menu",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Unit TR 01, 3rd Floor, Vastrapur, Ahmedabad",
+            "addressLocality": "Vastrapur, Ahmedabad",
+            "addressRegion": "Ahmedabad",
+            "postalCode": "380052",
+            "addressCountry": "India"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "23.0400000000",
+            "longitude": "72.5300000000"
+        },
+        "potentialAction": {
+            "@type": "OrderAction",
+            "deliveryMethod": [
+                "http://purl.org/goodrelations/v1#DeliveryModeOwnFleet"
+            ],
+            "target": {
+                "@type": "EntryPoint",
+                "inLanguage": "en-US",
+                "url": "/ahmedabad/chilis-grill-bar-vastrapur/book",
+                "actionPlatform": [
+                    "http://schema.org/DesktopWebPlatform",
+                    "http://schema.org/MobileWebPlatform",
+                    "http://schema.org/IOSPlatform",
+                    "http://schema.org/AndroidPlatform"
+                ]
+            },
+            "inLanguage": ""
+        },
+        "telephone": "+919667980058",
+        "priceRange": "₹2,000 for two people (approx.)",
+        "paymentAccepted": "",
+        "image": "https://b.zmtcdn.com/data/pictures/9/21200809/3c2ce42e03e04b127f99551214fc2448.jpg",
+        "servesCuisine": "Pizza, Burger",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.5",
+            "ratingCount": 2592,
+            "bestRating": 5,
+            "worstRating": 0
+        }
+    }
+]
